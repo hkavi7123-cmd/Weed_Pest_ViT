@@ -1,0 +1,169 @@
+{
+  "task": "Weed Classification",
+  "stage": 9,
+  "model_architecture": "DeiT-Tiny Patch16-224 (Stage 9 Optimized)",
+  "input_resolution": "224x224",
+  "batch_size": 32,
+  "epochs_trained": 20,
+  "best_epoch": 18,
+  "total_training_minutes": 89.43,
+  "best_val_macro_f1": 0.931124,
+  "test_results": {
+    "test_accuracy": 0.941279,
+    "macro_precision": 0.925933,
+    "macro_recall": 0.93255,
+    "macro_f1": 0.928836,
+    "weighted_f1": 0.941039,
+    "baseline_vit_accuracy": 0.905142,
+    "baseline_vit_macro_f1": 0.88462,
+    "accuracy_delta": 0.036137,
+    "macro_f1_delta": 0.044216
+  },
+  "torchscript": {
+    "path": "C:\\Users\\ASUS\\Desktop\\Weed_Pest_ViT\\checkpoints\\optimized\\stage9_weed\\weed_vit_s9_traced.pt",
+    "size_mb": 21.45,
+    "parity_mae": 0.0
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.8209,
+      "val_loss": 0.8918,
+      "val_accuracy": 0.919192,
+      "val_macro_f1": 0.903368
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.8297,
+      "val_loss": 0.9077,
+      "val_accuracy": 0.91745,
+      "val_macro_f1": 0.904346
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.8165,
+      "val_loss": 0.9061,
+      "val_accuracy": 0.913967,
+      "val_macro_f1": 0.897197
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.8068,
+      "val_loss": 0.8755,
+      "val_accuracy": 0.928945,
+      "val_macro_f1": 0.910981
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.7911,
+      "val_loss": 0.8952,
+      "val_accuracy": 0.92372,
+      "val_macro_f1": 0.907272
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.7802,
+      "val_loss": 0.9151,
+      "val_accuracy": 0.912226,
+      "val_macro_f1": 0.895554
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.7686,
+      "val_loss": 0.9008,
+      "val_accuracy": 0.919889,
+      "val_macro_f1": 0.903291
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.7571,
+      "val_loss": 0.8989,
+      "val_accuracy": 0.924417,
+      "val_macro_f1": 0.909448
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.7411,
+      "val_loss": 0.8891,
+      "val_accuracy": 0.931731,
+      "val_macro_f1": 0.919991
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.7306,
+      "val_loss": 0.8968,
+      "val_accuracy": 0.923372,
+      "val_macro_f1": 0.904709
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.7221,
+      "val_loss": 0.8723,
+      "val_accuracy": 0.932079,
+      "val_macro_f1": 0.918359
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.7099,
+      "val_loss": 0.9014,
+      "val_accuracy": 0.924765,
+      "val_macro_f1": 0.908341
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.702,
+      "val_loss": 0.8908,
+      "val_accuracy": 0.929641,
+      "val_macro_f1": 0.918141
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.6933,
+      "val_loss": 0.877,
+      "val_accuracy": 0.935214,
+      "val_macro_f1": 0.923304
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.6906,
+      "val_loss": 0.8798,
+      "val_accuracy": 0.932776,
+      "val_macro_f1": 0.919438
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.6809,
+      "val_loss": 0.877,
+      "val_accuracy": 0.936259,
+      "val_macro_f1": 0.921579
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.6774,
+      "val_loss": 0.8742,
+      "val_accuracy": 0.936607,
+      "val_macro_f1": 0.924501
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.674,
+      "val_loss": 0.8675,
+      "val_accuracy": 0.942877,
+      "val_macro_f1": 0.931124
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.6718,
+      "val_loss": 0.8699,
+      "val_accuracy": 0.940091,
+      "val_macro_f1": 0.928755
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.6706,
+      "val_loss": 0.8682,
+      "val_accuracy": 0.941135,
+      "val_macro_f1": 0.929959
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "task": "Weed Classification",
+  "dataset_split": "test",
+  "samples_evaluated": 2878,
+  "classes_count": 16,
+  "overall_accuracy": 0.7418346073662265,
+  "macro_precision": 0.7188112509278608,
+  "macro_recall": 0.7112560463615032,
+  "macro_f1_score": 0.7070818709141742,
+  "weighted_precision": 0.7474764328631281,
+  "weighted_recall": 0.7418346073662265,
+  "weighted_f1_score": 0.7394562915821372,
+  "per_class_metrics": [
+    {
+      "Class Index": 0,
+      "Raw Class Code": "0.Kena_(Commplina_benghalensio)",
+      "Common Name": "Benghal Dayflower (Kena)",
+      "Scientific Name": "Commelina benghalensis",
+      "Precision (%)": 56.76,
+      "Recall (%)": 65.62,
+      "F1-Score (%)": 60.87,
+      "Test Support (Images)": 256
+    },
+    {
+      "Class Index": 1,
+      "Raw Class Code": "1..Lavhala_(Cyperus_Rotundus)",
+      "Common Name": "Nut Grass / Purple Nutsedge (Lavhala)",
+      "Scientific Name": "Cyperus rotundus",
+      "Precision (%)": 71.5,
+      "Recall (%)": 80.79,
+      "F1-Score (%)": 75.86,
+      "Test Support (Images)": 177
+    },
+    {
+      "Class Index": 2,
+      "Raw Class Code": "10.Gajar_gavat_(Parthenium hysterophorus)",
+      "Common Name": "Parthenium / Congress Grass (Gajar Gavat)",
+      "Scientific Name": "Parthenium hysterophorus",
+      "Precision (%)": 83.4,
+      "Recall (%)": 88.79,
+      "F1-Score (%)": 86.01,
+      "Test Support (Images)": 232
+    },
+    {
+      "Class Index": 3,
+      "Raw Class Code": "11.Graceful_Sandmart_(Euphorbia hypericifolia)",
+      "Common Name": "Graceful Sandmat",
+      "Scientific Name": "Euphorbia hypericifolia",
+      "Precision (%)": 54.55,
+      "Recall (%)": 60.0,
+      "F1-Score (%)": 57.14,
+      "Test Support (Images)": 40
+    },
+    {
+      "Class Index": 4,
+      "Raw Class Code": "12.Sicklepod_(Senna obtusifolia)",
+      "Common Name": "Sicklepod / Takla (Senna obtusifolia)",
+      "Scientific Name": "Senna obtusifolia (Cassia tora)",
+      "Precision (%)": 60.76,
+      "Recall (%)": 49.48,
+      "F1-Score (%)": 54.55,
+      "Test Support (Images)": 97
+    },
+    {
+      "Class Index": 5,
+      "Raw Class Code": "13.Harali_(Cynodon_dactylon)",
+      "Common Name": "Bermuda Grass / Doob Grass (Harali)",
+      "Scientific Name": "Cynodon dactylon",
+      "Precision (%)": 63.43,
+      "Recall (%)": 79.44,
+      "F1-Score (%)": 70.54,
+      "Test Support (Images)": 107
+    },
+    {
+      "Class Index": 6,
+      "Raw Class Code": "14.Dwarf_cassia_(Chamaecrista pumila)",
+      "Common Name": "Dwarf Cassia / Sensitive Partridge Pea",
+      "Scientific Name": "Chamaecrista pumila",
+      "Precision (%)": 90.27,
+      "Recall (%)": 85.2,
+      "F1-Score (%)": 87.66,
+      "Test Support (Images)": 196
+    },
+    {
+      "Class Index": 7,
+      "Raw Class Code": "15.Punarnava _(Boerhaavia diffusa)",
+      "Common Name": "Spreading Hogweed / Tarvine (Punarnava)",
+      "Scientific Name": "Boerhaavia diffusa",
+      "Precision (%)": 68.12,
+      "Recall (%)": 57.32,
+      "F1-Score (%)": 62.25,
+      "Test Support (Images)": 82
+    },
+    {
+      "Class Index": 8,
+      "Raw Class Code": "2.Lamber_Quarter_plant(Chenopodium )",
+      "Common Name": "Lamb's Quarters (Bathua / Chandan Batwa)",
+      "Scientific Name": "Chenopodium album",
+      "Precision (%)": 51.35,
+      "Recall (%)": 30.16,
+      "F1-Score (%)": 38.0,
+      "Test Support (Images)": 126
+    },
+    {
+      "Class Index": 9,
+      "Raw Class Code": "3.Little_Mallow(Malva parviflora)",
+      "Common Name": "Cheeseweed / Little Mallow",
+      "Scientific Name": "Malva parviflora",
+      "Precision (%)": 83.16,
+      "Recall (%)": 75.24,
+      "F1-Score (%)": 79.0,
+      "Test Support (Images)": 315
+    },
+    {
+      "Class Index": 10,
+      "Raw Class Code": "4.Moti_dudhi(Euphorbia_geneculata_L)",
+      "Common Name": "Wild Poinsettia (Moti Dudhi)",
+      "Scientific Name": "Euphorbia geniculata (heterophylla)",
+      "Precision (%)": 86.32,
+      "Recall (%)": 81.15,
+      "F1-Score (%)": 83.66,
+      "Test Support (Images)": 451
+    },
+    {
+      "Class Index": 11,
+      "Raw Class Code": "5.Obscure_morning _glory(Ipomoea obscura)",
+      "Common Name": "Obscure Morning Glory",
+      "Scientific Name": "Ipomoea obscura",
+      "Precision (%)": 64.98,
+      "Recall (%)": 73.17,
+      "F1-Score (%)": 68.83,
+      "Test Support (Images)": 246
+    },
+    {
+      "Class Index": 12,
+      "Raw Class Code": "6.Asian_Pigeonwings_(Clitoria Ternatea)",
+      "Common Name": "Asian Pigeonwings / Butterfly Pea (Aparajita)",
+      "Scientific Name": "Clitoria ternatea",
+      "Precision (%)": 59.73,
+      "Recall (%)": 87.25,
+      "F1-Score (%)": 70.92,
+      "Test Support (Images)": 102
+    },
+    {
+      "Class Index": 13,
+      "Raw Class Code": "7.Bilayat_(Mexicana_Argemone)",
+      "Common Name": "Mexican Prickly Poppy (Bilayat / Satyanashi)",
+      "Scientific Name": "Argemone mexicana",
+      "Precision (%)": 90.65,
+      "Recall (%)": 97.67,
+      "F1-Score (%)": 94.03,
+      "Test Support (Images)": 129
+    },
+    {
+      "Class Index": 14,
+      "Raw Class Code": "8.Choti_dudhi_(Euphorbia_hirta)",
+      "Common Name": "Asthma Plant / Garden Spurge (Choti Dudhi)",
+      "Scientific Name": "Euphorbia hirta",
+      "Precision (%)": 92.73,
+      "Recall (%)": 58.62,
+      "F1-Score (%)": 71.83,
+      "Test Support (Images)": 87
+    },
+    {
+      "Class Index": 15,
+      "Raw Class Code": "9.Digitaria_SP_(Digitaria Sanguinalis )",
+      "Common Name": "Crabgrass / Large Crabgrass",
+      "Scientific Name": "Digitaria sanguinalis",
+      "Precision (%)": 72.4,
+      "Recall (%)": 68.09,
+      "F1-Score (%)": 70.18,
+      "Test Support (Images)": 235
+    }
+  ],
+  "confusion_matrix_raw_plot": "C:\\Users\\ASUS\\Desktop\\Weed_Pest_ViT\\reports\\weed\\weed_confusion_matrix_test.png",
+  "confusion_matrix_norm_plot": "C:\\Users\\ASUS\\Desktop\\Weed_Pest_ViT\\reports\\weed\\weed_confusion_matrix_normalized_test.png",
+  "csv_report": "C:\\Users\\ASUS\\Desktop\\Weed_Pest_ViT\\reports\\weed\\weed_classification_report_test.csv",
+  "txt_report": "C:\\Users\\ASUS\\Desktop\\Weed_Pest_ViT\\reports\\weed\\weed_classification_report_test.txt"
+}

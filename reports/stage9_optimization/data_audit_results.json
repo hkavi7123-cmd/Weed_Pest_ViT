@@ -1,0 +1,846 @@
+{
+  "timestamp": "2026-11-10 11:36:56",
+  "weed": {
+    "task": "weed",
+    "num_classes": 16,
+    "total_images": 19141,
+    "split_counts": {
+      "train": 13392,
+      "val": 2871,
+      "test": 2878
+    },
+    "imbalance": {
+      "min_train": 183,
+      "max_train": 2101,
+      "mean_train": 837.0,
+      "ratio": 11.48
+    },
+    "missing_in_val": [],
+    "missing_in_test": [],
+    "exact_cross_split_leakage_count": 126,
+    "near_cross_split_matches_count": 59,
+    "class_distribution": [
+      {
+        "class": "0.Kena_(Commplina_benghalensio)",
+        "train": 1192,
+        "val": 256,
+        "test": 256,
+        "total": 1704
+      },
+      {
+        "class": "1..Lavhala_(Cyperus_Rotundus)",
+        "train": 823,
+        "val": 177,
+        "test": 177,
+        "total": 1177
+      },
+      {
+        "class": "10.Gajar_gavat_(Parthenium hysterophorus)",
+        "train": 1080,
+        "val": 231,
+        "test": 232,
+        "total": 1543
+      },
+      {
+        "class": "11.Graceful_Sandmart_(Euphorbia hypericifolia)",
+        "train": 183,
+        "val": 39,
+        "test": 40,
+        "total": 262
+      },
+      {
+        "class": "12.Sicklepod_(Senna obtusifolia)",
+        "train": 450,
+        "val": 96,
+        "test": 97,
+        "total": 643
+      },
+      {
+        "class": "13.Harali_(Cynodon_dactylon)",
+        "train": 496,
+        "val": 106,
+        "test": 107,
+        "total": 709
+      },
+      {
+        "class": "14.Dwarf_cassia_(Chamaecrista pumila)",
+        "train": 914,
+        "val": 196,
+        "test": 196,
+        "total": 1306
+      },
+      {
+        "class": "15.Punarnava _(Boerhaavia diffusa)",
+        "train": 380,
+        "val": 82,
+        "test": 82,
+        "total": 544
+      },
+      {
+        "class": "2.Lamber_Quarter_plant(Chenopodium )",
+        "train": 585,
+        "val": 125,
+        "test": 126,
+        "total": 836
+      },
+      {
+        "class": "3.Little_Mallow(Malva parviflora)",
+        "train": 1470,
+        "val": 315,
+        "test": 315,
+        "total": 2100
+      },
+      {
+        "class": "4.Moti_dudhi(Euphorbia_geneculata_L)",
+        "train": 2101,
+        "val": 450,
+        "test": 451,
+        "total": 3002
+      },
+      {
+        "class": "5.Obscure_morning _glory(Ipomoea obscura)",
+        "train": 1145,
+        "val": 246,
+        "test": 246,
+        "total": 1637
+      },
+      {
+        "class": "6.Asian_Pigeonwings_(Clitoria Ternatea)",
+        "train": 474,
+        "val": 102,
+        "test": 102,
+        "total": 678
+      },
+      {
+        "class": "7.Bilayat_(Mexicana_Argemone)",
+        "train": 601,
+        "val": 129,
+        "test": 129,
+        "total": 859
+      },
+      {
+        "class": "8.Choti_dudhi_(Euphorbia_hirta)",
+        "train": 406,
+        "val": 87,
+        "test": 87,
+        "total": 580
+      },
+      {
+        "class": "9.Digitaria_SP_(Digitaria Sanguinalis )",
+        "train": 1092,
+        "val": 234,
+        "test": 235,
+        "total": 1561
+      }
+    ]
+  },
+  "pest": {
+    "task": "pest",
+    "num_classes": 97,
+    "total_images": 22284,
+    "split_counts": {
+      "train": 15201,
+      "val": 2639,
+      "test": 4444
+    },
+    "imbalance": {
+      "min_train": 2,
+      "max_train": 2000,
+      "mean_train": 156.71,
+      "ratio": 1000.0
+    },
+    "missing_in_val": [
+      "class_36",
+      "class_52",
+      "class_6",
+      "class_61",
+      "class_85"
+    ],
+    "missing_in_test": [
+      "class_61"
+    ],
+    "exact_cross_split_leakage_count": 0,
+    "near_cross_split_matches_count": 2,
+    "class_distribution": [
+      {
+        "class": "class_0",
+        "train": 129,
+        "val": 22,
+        "test": 39,
+        "total": 190
+      },
+      {
+        "class": "class_1",
+        "train": 96,
+        "val": 8,
+        "test": 26,
+        "total": 130
+      },
+      {
+        "class": "class_10",
+        "train": 105,
+        "val": 18,
+        "test": 30,
+        "total": 153
+      },
+      {
+        "class": "class_100",
+        "train": 39,
+        "val": 14,
+        "test": 12,
+        "total": 65
+      },
+      {
+        "class": "class_101",
+        "train": 2000,
+        "val": 382,
+        "test": 593,
+        "total": 2975
+      },
+      {
+        "class": "class_11",
+        "train": 79,
+        "val": 17,
+        "test": 23,
+        "total": 119
+      },
+      {
+        "class": "class_12",
+        "train": 14,
+        "val": 2,
+        "test": 4,
+        "total": 20
+      },
+      {
+        "class": "class_13",
+        "train": 25,
+        "val": 4,
+        "test": 7,
+        "total": 36
+      },
+      {
+        "class": "class_14",
+        "train": 479,
+        "val": 79,
+        "test": 118,
+        "total": 676
+      },
+      {
+        "class": "class_15",
+        "train": 597,
+        "val": 104,
+        "test": 176,
+        "total": 877
+      },
+      {
+        "class": "class_16",
+        "train": 364,
+        "val": 59,
+        "test": 109,
+        "total": 532
+      },
+      {
+        "class": "class_17",
+        "train": 41,
+        "val": 6,
+        "test": 13,
+        "total": 60
+      },
+      {
+        "class": "class_18",
+        "train": 218,
+        "val": 32,
+        "test": 67,
+        "total": 317
+      },
+      {
+        "class": "class_19",
+        "train": 127,
+        "val": 9,
+        "test": 40,
+        "total": 176
+      },
+      {
+        "class": "class_2",
+        "train": 17,
+        "val": 3,
+        "test": 5,
+        "total": 25
+      },
+      {
+        "class": "class_20",
+        "train": 136,
+        "val": 30,
+        "test": 43,
+        "total": 209
+      },
+      {
+        "class": "class_21",
+        "train": 108,
+        "val": 23,
+        "test": 37,
+        "total": 168
+      },
+      {
+        "class": "class_22",
+        "train": 294,
+        "val": 56,
+        "test": 90,
+        "total": 440
+      },
+      {
+        "class": "class_23",
+        "train": 149,
+        "val": 26,
+        "test": 41,
+        "total": 216
+      },
+      {
+        "class": "class_24",
+        "train": 962,
+        "val": 151,
+        "test": 282,
+        "total": 1395
+      },
+      {
+        "class": "class_25",
+        "train": 161,
+        "val": 30,
+        "test": 47,
+        "total": 238
+      },
+      {
+        "class": "class_26",
+        "train": 170,
+        "val": 34,
+        "test": 50,
+        "total": 254
+      },
+      {
+        "class": "class_27",
+        "train": 225,
+        "val": 25,
+        "test": 60,
+        "total": 310
+      },
+      {
+        "class": "class_28",
+        "train": 43,
+        "val": 17,
+        "test": 12,
+        "total": 72
+      },
+      {
+        "class": "class_29",
+        "train": 78,
+        "val": 19,
+        "test": 28,
+        "total": 125
+      },
+      {
+        "class": "class_3",
+        "train": 121,
+        "val": 24,
+        "test": 34,
+        "total": 179
+      },
+      {
+        "class": "class_30",
+        "train": 16,
+        "val": 3,
+        "test": 6,
+        "total": 25
+      },
+      {
+        "class": "class_31",
+        "train": 49,
+        "val": 9,
+        "test": 14,
+        "total": 72
+      },
+      {
+        "class": "class_32",
+        "train": 47,
+        "val": 2,
+        "test": 15,
+        "total": 64
+      },
+      {
+        "class": "class_33",
+        "train": 70,
+        "val": 16,
+        "test": 22,
+        "total": 108
+      },
+      {
+        "class": "class_34",
+        "train": 97,
+        "val": 20,
+        "test": 29,
+        "total": 146
+      },
+      {
+        "class": "class_35",
+        "train": 18,
+        "val": 4,
+        "test": 5,
+        "total": 27
+      },
+      {
+        "class": "class_36",
+        "train": 27,
+        "val": 0,
+        "test": 7,
+        "total": 34
+      },
+      {
+        "class": "class_37",
+        "train": 278,
+        "val": 32,
+        "test": 74,
+        "total": 384
+      },
+      {
+        "class": "class_38",
+        "train": 174,
+        "val": 36,
+        "test": 56,
+        "total": 266
+      },
+      {
+        "class": "class_39",
+        "train": 280,
+        "val": 57,
+        "test": 83,
+        "total": 420
+      },
+      {
+        "class": "class_4",
+        "train": 56,
+        "val": 10,
+        "test": 16,
+        "total": 82
+      },
+      {
+        "class": "class_40",
+        "train": 50,
+        "val": 7,
+        "test": 14,
+        "total": 71
+      },
+      {
+        "class": "class_41",
+        "train": 69,
+        "val": 11,
+        "test": 20,
+        "total": 100
+      },
+      {
+        "class": "class_42",
+        "train": 111,
+        "val": 15,
+        "test": 31,
+        "total": 157
+      },
+      {
+        "class": "class_43",
+        "train": 65,
+        "val": 17,
+        "test": 18,
+        "total": 100
+      },
+      {
+        "class": "class_44",
+        "train": 60,
+        "val": 12,
+        "test": 19,
+        "total": 91
+      },
+      {
+        "class": "class_45",
+        "train": 309,
+        "val": 40,
+        "test": 85,
+        "total": 434
+      },
+      {
+        "class": "class_46",
+        "train": 162,
+        "val": 29,
+        "test": 46,
+        "total": 237
+      },
+      {
+        "class": "class_47",
+        "train": 247,
+        "val": 47,
+        "test": 71,
+        "total": 365
+      },
+      {
+        "class": "class_48",
+        "train": 373,
+        "val": 70,
+        "test": 109,
+        "total": 552
+      },
+      {
+        "class": "class_49",
+        "train": 194,
+        "val": 25,
+        "test": 51,
+        "total": 270
+      },
+      {
+        "class": "class_5",
+        "train": 67,
+        "val": 9,
+        "test": 19,
+        "total": 95
+      },
+      {
+        "class": "class_50",
+        "train": 332,
+        "val": 48,
+        "test": 96,
+        "total": 476
+      },
+      {
+        "class": "class_51",
+        "train": 673,
+        "val": 142,
+        "test": 198,
+        "total": 1013
+      },
+      {
+        "class": "class_52",
+        "train": 2,
+        "val": 0,
+        "test": 3,
+        "total": 5
+      },
+      {
+        "class": "class_53",
+        "train": 43,
+        "val": 9,
+        "test": 13,
+        "total": 65
+      },
+      {
+        "class": "class_54",
+        "train": 33,
+        "val": 6,
+        "test": 9,
+        "total": 48
+      },
+      {
+        "class": "class_55",
+        "train": 13,
+        "val": 3,
+        "test": 4,
+        "total": 20
+      },
+      {
+        "class": "class_56",
+        "train": 38,
+        "val": 8,
+        "test": 11,
+        "total": 57
+      },
+      {
+        "class": "class_57",
+        "train": 24,
+        "val": 4,
+        "test": 7,
+        "total": 35
+      },
+      {
+        "class": "class_58",
+        "train": 154,
+        "val": 23,
+        "test": 47,
+        "total": 224
+      },
+      {
+        "class": "class_6",
+        "train": 22,
+        "val": 0,
+        "test": 6,
+        "total": 28
+      },
+      {
+        "class": "class_61",
+        "train": 2,
+        "val": 0,
+        "test": 0,
+        "total": 2
+      },
+      {
+        "class": "class_62",
+        "train": 123,
+        "val": 18,
+        "test": 35,
+        "total": 176
+      },
+      {
+        "class": "class_64",
+        "train": 54,
+        "val": 6,
+        "test": 13,
+        "total": 73
+      },
+      {
+        "class": "class_65",
+        "train": 21,
+        "val": 4,
+        "test": 6,
+        "total": 31
+      },
+      {
+        "class": "class_66",
+        "train": 191,
+        "val": 32,
+        "test": 56,
+        "total": 279
+      },
+      {
+        "class": "class_67",
+        "train": 217,
+        "val": 53,
+        "test": 68,
+        "total": 338
+      },
+      {
+        "class": "class_68",
+        "train": 112,
+        "val": 14,
+        "test": 31,
+        "total": 157
+      },
+      {
+        "class": "class_69",
+        "train": 131,
+        "val": 34,
+        "test": 41,
+        "total": 206
+      },
+      {
+        "class": "class_7",
+        "train": 74,
+        "val": 21,
+        "test": 22,
+        "total": 117
+      },
+      {
+        "class": "class_70",
+        "train": 875,
+        "val": 139,
+        "test": 254,
+        "total": 1268
+      },
+      {
+        "class": "class_71",
+        "train": 71,
+        "val": 18,
+        "test": 23,
+        "total": 112
+      },
+      {
+        "class": "class_72",
+        "train": 9,
+        "val": 2,
+        "test": 2,
+        "total": 13
+      },
+      {
+        "class": "class_73",
+        "train": 68,
+        "val": 18,
+        "test": 22,
+        "total": 108
+      },
+      {
+        "class": "class_74",
+        "train": 53,
+        "val": 15,
+        "test": 14,
+        "total": 82
+      },
+      {
+        "class": "class_76",
+        "train": 200,
+        "val": 31,
+        "test": 59,
+        "total": 290
+      },
+      {
+        "class": "class_77",
+        "train": 373,
+        "val": 71,
+        "test": 102,
+        "total": 546
+      },
+      {
+        "class": "class_78",
+        "train": 244,
+        "val": 41,
+        "test": 85,
+        "total": 370
+      },
+      {
+        "class": "class_79",
+        "train": 130,
+        "val": 14,
+        "test": 39,
+        "total": 183
+      },
+      {
+        "class": "class_8",
+        "train": 57,
+        "val": 5,
+        "test": 16,
+        "total": 78
+      },
+      {
+        "class": "class_81",
+        "train": 25,
+        "val": 9,
+        "test": 12,
+        "total": 46
+      },
+      {
+        "class": "class_82",
+        "train": 111,
+        "val": 10,
+        "test": 27,
+        "total": 148
+      },
+      {
+        "class": "class_83",
+        "train": 35,
+        "val": 10,
+        "test": 13,
+        "total": 58
+      },
+      {
+        "class": "class_84",
+        "train": 89,
+        "val": 16,
+        "test": 26,
+        "total": 131
+      },
+      {
+        "class": "class_85",
+        "train": 21,
+        "val": 0,
+        "test": 6,
+        "total": 27
+      },
+      {
+        "class": "class_86",
+        "train": 318,
+        "val": 35,
+        "test": 85,
+        "total": 438
+      },
+      {
+        "class": "class_87",
+        "train": 88,
+        "val": 18,
+        "test": 27,
+        "total": 133
+      },
+      {
+        "class": "class_88",
+        "train": 14,
+        "val": 4,
+        "test": 5,
+        "total": 23
+      },
+      {
+        "class": "class_89",
+        "train": 14,
+        "val": 3,
+        "test": 5,
+        "total": 22
+      },
+      {
+        "class": "class_9",
+        "train": 38,
+        "val": 4,
+        "test": 12,
+        "total": 54
+      },
+      {
+        "class": "class_90",
+        "train": 19,
+        "val": 5,
+        "test": 4,
+        "total": 28
+      },
+      {
+        "class": "class_91",
+        "train": 6,
+        "val": 1,
+        "test": 1,
+        "total": 8
+      },
+      {
+        "class": "class_92",
+        "train": 54,
+        "val": 8,
+        "test": 15,
+        "total": 77
+      },
+      {
+        "class": "class_93",
+        "train": 15,
+        "val": 2,
+        "test": 5,
+        "total": 22
+      },
+      {
+        "class": "class_94",
+        "train": 103,
+        "val": 18,
+        "test": 29,
+        "total": 150
+      },
+      {
+        "class": "class_95",
+        "train": 123,
+        "val": 23,
+        "test": 37,
+        "total": 183
+      },
+      {
+        "class": "class_96",
+        "train": 46,
+        "val": 7,
+        "test": 13,
+        "total": 66
+      },
+      {
+        "class": "class_97",
+        "train": 40,
+        "val": 8,
+        "test": 12,
+        "total": 60
+      },
+      {
+        "class": "class_98",
+        "train": 9,
+        "val": 1,
+        "test": 3,
+        "total": 13
+      },
+      {
+        "class": "class_99",
+        "train": 98,
+        "val": 13,
+        "test": 29,
+        "total": 140
+      }
+    ]
+  }
+}

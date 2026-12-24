@@ -1,0 +1,205 @@
+{
+  "val_total": 2871,
+  "standard_accuracy": 0.9428770463253222,
+  "standard_macro_f1": 0.9311235262849009,
+  "tta2_accuracy": 0.9414838035527691,
+  "tta4_accuracy": 0.9428770463253222,
+  "tta4_macro_f1": 0.9310282149122462,
+  "weakest_classes": [
+    {
+      "idx": 3,
+      "name": "11.Graceful_Sandmart_(Euphorbia hypericifolia)",
+      "support": 39,
+      "tp": 31,
+      "fp": 6,
+      "fn": 8,
+      "prec": 0.8378,
+      "rec": 0.7949,
+      "f1": 0.8158
+    },
+    {
+      "idx": 8,
+      "name": "2.Lamber_Quarter_plant(Chenopodium )",
+      "support": 125,
+      "tp": 109,
+      "fp": 26,
+      "fn": 16,
+      "prec": 0.8074,
+      "rec": 0.872,
+      "f1": 0.8385
+    },
+    {
+      "idx": 15,
+      "name": "9.Digitaria_SP_(Digitaria Sanguinalis )",
+      "support": 234,
+      "tp": 209,
+      "fp": 32,
+      "fn": 25,
+      "prec": 0.8672,
+      "rec": 0.8932,
+      "f1": 0.88
+    },
+    {
+      "idx": 5,
+      "name": "13.Harali_(Cynodon_dactylon)",
+      "support": 106,
+      "tp": 97,
+      "fp": 12,
+      "fn": 9,
+      "prec": 0.8899,
+      "rec": 0.9151,
+      "f1": 0.9023
+    },
+    {
+      "idx": 0,
+      "name": "0.Kena_(Commplina_benghalensio)",
+      "support": 256,
+      "tp": 229,
+      "fp": 19,
+      "fn": 27,
+      "prec": 0.9234,
+      "rec": 0.8945,
+      "f1": 0.9087
+    },
+    {
+      "idx": 1,
+      "name": "1..Lavhala_(Cyperus_Rotundus)",
+      "support": 177,
+      "tp": 159,
+      "fp": 13,
+      "fn": 18,
+      "prec": 0.9244,
+      "rec": 0.8983,
+      "f1": 0.9112
+    },
+    {
+      "idx": 4,
+      "name": "12.Sicklepod_(Senna obtusifolia)",
+      "support": 96,
+      "tp": 88,
+      "fp": 6,
+      "fn": 8,
+      "prec": 0.9362,
+      "rec": 0.9167,
+      "f1": 0.9263
+    },
+    {
+      "idx": 14,
+      "name": "8.Choti_dudhi_(Euphorbia_hirta)",
+      "support": 87,
+      "tp": 83,
+      "fp": 7,
+      "fn": 4,
+      "prec": 0.9222,
+      "rec": 0.954,
+      "f1": 0.9379
+    }
+  ],
+  "top_confusion_pairs": [
+    {
+      "true_idx": 0,
+      "pred_idx": 8,
+      "true_name": "0.Kena_(Commplina_benghalensio)",
+      "pred_name": "2.Lamber_Quarter_plant(Chenopodium )",
+      "count": 20
+    },
+    {
+      "true_idx": 1,
+      "pred_idx": 15,
+      "true_name": "1..Lavhala_(Cyperus_Rotundus)",
+      "pred_name": "9.Digitaria_SP_(Digitaria Sanguinalis )",
+      "count": 16
+    },
+    {
+      "true_idx": 15,
+      "pred_idx": 1,
+      "true_name": "9.Digitaria_SP_(Digitaria Sanguinalis )",
+      "pred_name": "1..Lavhala_(Cyperus_Rotundus)",
+      "count": 10
+    },
+    {
+      "true_idx": 5,
+      "pred_idx": 15,
+      "true_name": "13.Harali_(Cynodon_dactylon)",
+      "pred_name": "9.Digitaria_SP_(Digitaria Sanguinalis )",
+      "count": 9
+    },
+    {
+      "true_idx": 8,
+      "pred_idx": 0,
+      "true_name": "2.Lamber_Quarter_plant(Chenopodium )",
+      "pred_name": "0.Kena_(Commplina_benghalensio)",
+      "count": 9
+    },
+    {
+      "true_idx": 15,
+      "pred_idx": 5,
+      "true_name": "9.Digitaria_SP_(Digitaria Sanguinalis )",
+      "pred_name": "13.Harali_(Cynodon_dactylon)",
+      "count": 9
+    },
+    {
+      "true_idx": 3,
+      "pred_idx": 14,
+      "true_name": "11.Graceful_Sandmart_(Euphorbia hypericifolia)",
+      "pred_name": "8.Choti_dudhi_(Euphorbia_hirta)",
+      "count": 5
+    },
+    {
+      "true_idx": 7,
+      "pred_idx": 2,
+      "true_name": "15.Punarnava _(Boerhaavia diffusa)",
+      "pred_name": "10.Gajar_gavat_(Parthenium hysterophorus)",
+      "count": 4
+    },
+    {
+      "true_idx": 10,
+      "pred_idx": 8,
+      "true_name": "4.Moti_dudhi(Euphorbia_geneculata_L)",
+      "pred_name": "2.Lamber_Quarter_plant(Chenopodium )",
+      "count": 4
+    },
+    {
+      "true_idx": 15,
+      "pred_idx": 10,
+      "true_name": "9.Digitaria_SP_(Digitaria Sanguinalis )",
+      "pred_name": "4.Moti_dudhi(Euphorbia_geneculata_L)",
+      "count": 4
+    },
+    {
+      "true_idx": 0,
+      "pred_idx": 10,
+      "true_name": "0.Kena_(Commplina_benghalensio)",
+      "pred_name": "4.Moti_dudhi(Euphorbia_geneculata_L)",
+      "count": 3
+    },
+    {
+      "true_idx": 4,
+      "pred_idx": 3,
+      "true_name": "12.Sicklepod_(Senna obtusifolia)",
+      "pred_name": "11.Graceful_Sandmart_(Euphorbia hypericifolia)",
+      "count": 3
+    },
+    {
+      "true_idx": 8,
+      "pred_idx": 10,
+      "true_name": "2.Lamber_Quarter_plant(Chenopodium )",
+      "pred_name": "4.Moti_dudhi(Euphorbia_geneculata_L)",
+      "count": 3
+    },
+    {
+      "true_idx": 9,
+      "pred_idx": 0,
+      "true_name": "3.Little_Mallow(Malva parviflora)",
+      "pred_name": "0.Kena_(Commplina_benghalensio)",
+      "count": 3
+    },
+    {
+      "true_idx": 9,
+      "pred_idx": 11,
+      "true_name": "3.Little_Mallow(Malva parviflora)",
+      "pred_name": "5.Obscure_morning _glory(Ipomoea obscura)",
+      "count": 3
+    }
+  ]
+}

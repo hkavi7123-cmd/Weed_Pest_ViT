@@ -1,0 +1,37 @@
+{
+  "experiment": "exp2_selective",
+  "description": "Selective Class-Aware Confusion Weighting & Mild MixUp Fine-Tuning",
+  "starting_checkpoint": "C:\\Users\\ASUS\\Desktop\\Weed_Pest_ViT\\checkpoints\\weed_optimization\\exp1_ema\\best_model.pth",
+  "saved_best_checkpoint": "C:\\Users\\ASUS\\Desktop\\Weed_Pest_ViT\\checkpoints\\weed_optimization\\exp2_selective\\best_model.pth",
+  "best_epoch": 1,
+  "best_model_type": "EMA",
+  "total_training_minutes": 24.99,
+  "validation_metrics": {
+    "best_val_accuracy": 0.94636,
+    "best_val_macro_f1": 0.936112,
+    "exp1_val_accuracy": 0.944619,
+    "exp1_val_macro_f1": 0.934199,
+    "stage9_val_accuracy": 0.942877,
+    "stage9_val_macro_f1": 0.931124,
+    "accuracy_delta_vs_exp1": 0.001741,
+    "macro_f1_delta_vs_exp1": 0.001913,
+    "accuracy_delta_vs_stage9": 0.003483,
+    "macro_f1_delta_vs_stage9": 0.004988
+  },
+  "hyperparameters": {
+    "backbone_lr": 1.2e-05,
+    "head_lr": 6e-05,
+    "weight_decay": 0.015,
+    "label_smoothing": 0.03,
+    "ema_decay": 0.999,
+    "mixup_alpha": 0.2,
+    "mixup_prob": 0.35,
+    "crop_scale": [
+      0.88,
+      1.0
+    ],
+    "batch_size": 16,
+    "max_epochs": 12,
+    "patience": 4
+  }
+}

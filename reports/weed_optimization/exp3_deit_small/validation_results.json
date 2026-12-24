@@ -1,0 +1,17 @@
+{
+  "candidate_checkpoint": "C:\\Users\\ASUS\\Desktop\\Weed_Pest_ViT\\checkpoints\\weed_optimization\\exp3_deit_small\\best_model.pth",
+  "torchscript_checkpoint": "C:\\Users\\ASUS\\Desktop\\Weed_Pest_ViT\\checkpoints\\weed_optimization\\exp3_deit_small\\weed_deit_small_traced.pt",
+  "model_architecture": "deit_small_patch16_224",
+  "parameters": 22050664,
+  "best_epoch": 8,
+  "model_type": "Online",
+  "total_training_minutes": 78.62,
+  "total_val_samples": 2871,
+  "correct_val_samples": 2696,
+  "error_val_samples": 175,
+  "val_accuracy": 0.939046,
+  "val_macro_precision": 0.929519,
+  "val_macro_recall": 0.927995,
+  "val_macro_f1": 0.928375,
+  "timestamp": "2026-11-12 10:49:21"
+}

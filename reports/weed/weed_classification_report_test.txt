@@ -1,0 +1,40 @@
+===========================================================================
+WEED CLASSIFICATION REPORT - TEST SPLIT
+Architecture: MobileNetV3-Small | Input: 224x224 | Classes: 16
+Total Test Samples: 2878
+===========================================================================
+
+                                                precision    recall  f1-score   support
+
+               0.Kena_(Commplina_benghalensio)     0.5676    0.6562    0.6087       256
+                 1..Lavhala_(Cyperus_Rotundus)     0.7150    0.8079    0.7586       177
+     10.Gajar_gavat_(Parthenium hysterophorus)     0.8340    0.8879    0.8601       232
+11.Graceful_Sandmart_(Euphorbia hypericifolia)     0.5455    0.6000    0.5714        40
+              12.Sicklepod_(Senna obtusifolia)     0.6076    0.4948    0.5455        97
+                  13.Harali_(Cynodon_dactylon)     0.6343    0.7944    0.7054       107
+         14.Dwarf_cassia_(Chamaecrista pumila)     0.9027    0.8520    0.8766       196
+            15.Punarnava _(Boerhaavia diffusa)     0.6812    0.5732    0.6225        82
+          2.Lamber_Quarter_plant(Chenopodium )     0.5135    0.3016    0.3800       126
+             3.Little_Mallow(Malva parviflora)     0.8316    0.7524    0.7900       315
+          4.Moti_dudhi(Euphorbia_geneculata_L)     0.8632    0.8115    0.8366       451
+     5.Obscure_morning _glory(Ipomoea obscura)     0.6498    0.7317    0.6883       246
+       6.Asian_Pigeonwings_(Clitoria Ternatea)     0.5973    0.8725    0.7092       102
+                 7.Bilayat_(Mexicana_Argemone)     0.9065    0.9767    0.9403       129
+               8.Choti_dudhi_(Euphorbia_hirta)     0.9273    0.5862    0.7183        87
+       9.Digitaria_SP_(Digitaria Sanguinalis )     0.7240    0.6809    0.7018       235
+
+                                      accuracy                         0.7418      2878
+                                     macro avg     0.7188    0.7113    0.7071      2878
+                                  weighted avg     0.7475    0.7418    0.7395      2878
+
+
+===========================================================================
+SUMMARY METRICS
+Overall Accuracy:   74.18%
+Macro Precision:    71.88%
+Macro Recall:       71.13%
+Macro F1-Score:     70.71%
+Weighted Precision: 74.75%
+Weighted Recall:    74.18%
+Weighted F1-Score:  73.95%
+===========================================================================

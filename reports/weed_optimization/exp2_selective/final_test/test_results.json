@@ -1,0 +1,16 @@
+{
+  "candidate_checkpoint": "C:\\Users\\ASUS\\Desktop\\Weed_Pest_ViT\\checkpoints\\weed_optimization\\exp2_selective\\best_model.pth",
+  "dataset": "data/processed/weed/test",
+  "total_test_samples": 2878,
+  "correct_samples": 2712,
+  "error_samples": 166,
+  "accuracy": 0.942321,
+  "macro_precision": 0.936124,
+  "macro_recall": 0.934774,
+  "macro_f1": 0.93527,
+  "weighted_f1": 0.942138,
+  "reached_95_percent": false,
+  "latency_ms_per_image": 7.27,
+  "throughput_fps": 137.49,
+  "evaluation_timestamp": "2026-11-12 09:20:09"
+}

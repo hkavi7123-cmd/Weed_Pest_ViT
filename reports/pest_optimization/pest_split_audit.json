@@ -1,0 +1,117 @@
+{
+  "timestamp": "2026-11-12 12:00:16",
+  "total_classes": 83,
+  "sample_counts": {
+    "train": 15033,
+    "val": 2606,
+    "test": 4392,
+    "total": 22031
+  },
+  "imbalance": {
+    "train_min": 21,
+    "train_max": 2000,
+    "train_median": 105.0,
+    "train_mean": 181.12048192771084,
+    "imbalance_ratio": 95.24,
+    "val_zero_classes": [
+      "class_36",
+      "class_6",
+      "class_85"
+    ]
+  },
+  "leakage": {
+    "train_val_leakage_count": 0,
+    "train_test_leakage_count": 0,
+    "val_test_leakage_count": 0
+  },
+  "internal_duplicates": {
+    "train": 1,
+    "val": 0,
+    "test": 0
+  },
+  "corrupt_files_count": 0,
+  "minority_classes": [
+    [
+      "class_65",
+      21
+    ],
+    [
+      "class_85",
+      21
+    ],
+    [
+      "class_6",
+      22
+    ],
+    [
+      "class_57",
+      24
+    ],
+    [
+      "class_13",
+      25
+    ],
+    [
+      "class_81",
+      25
+    ],
+    [
+      "class_36",
+      27
+    ],
+    [
+      "class_54",
+      33
+    ],
+    [
+      "class_83",
+      35
+    ],
+    [
+      "class_56",
+      38
+    ]
+  ],
+  "majority_classes": [
+    [
+      "class_50",
+      332
+    ],
+    [
+      "class_16",
+      364
+    ],
+    [
+      "class_48",
+      373
+    ],
+    [
+      "class_77",
+      373
+    ],
+    [
+      "class_14",
+      479
+    ],
+    [
+      "class_15",
+      597
+    ],
+    [
+      "class_51",
+      673
+    ],
+    [
+      "class_70",
+      875
+    ],
+    [
+      "class_24",
+      962
+    ],
+    [
+      "class_101",
+      2000
+    ]
+  ]
+}

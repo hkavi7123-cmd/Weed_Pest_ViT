@@ -1,0 +1,1032 @@
+{
+  "weed_test": {
+    "task": "Weed Classification",
+    "dataset_split": "test",
+    "samples_evaluated": 2878,
+    "classes_count": 16,
+    "overall_accuracy": 0.7418346073662265,
+    "macro_precision": 0.7188112509278608,
+    "macro_recall": 0.7112560463615032,
+    "macro_f1_score": 0.7070818709141742,
+    "weighted_precision": 0.7474764328631281,
+    "weighted_recall": 0.7418346073662265,
+    "weighted_f1_score": 0.7394562915821372,
+    "per_class_metrics": [
+      {
+        "Class Index": 0,
+        "Raw Class Code": "0.Kena_(Commplina_benghalensio)",
+        "Common Name": "Benghal Dayflower (Kena)",
+        "Scientific Name": "Commelina benghalensis",
+        "Precision (%)": 56.76,
+        "Recall (%)": 65.62,
+        "F1-Score (%)": 60.87,
+        "Test Support (Images)": 256
+      },
+      {
+        "Class Index": 1,
+        "Raw Class Code": "1..Lavhala_(Cyperus_Rotundus)",
+        "Common Name": "Nut Grass / Purple Nutsedge (Lavhala)",
+        "Scientific Name": "Cyperus rotundus",
+        "Precision (%)": 71.5,
+        "Recall (%)": 80.79,
+        "F1-Score (%)": 75.86,
+        "Test Support (Images)": 177
+      },
+      {
+        "Class Index": 2,
+        "Raw Class Code": "10.Gajar_gavat_(Parthenium hysterophorus)",
+        "Common Name": "Parthenium / Congress Grass (Gajar Gavat)",
+        "Scientific Name": "Parthenium hysterophorus",
+        "Precision (%)": 83.4,
+        "Recall (%)": 88.79,
+        "F1-Score (%)": 86.01,
+        "Test Support (Images)": 232
+      },
+      {
+        "Class Index": 3,
+        "Raw Class Code": "11.Graceful_Sandmart_(Euphorbia hypericifolia)",
+        "Common Name": "Graceful Sandmat",
+        "Scientific Name": "Euphorbia hypericifolia",
+        "Precision (%)": 54.55,
+        "Recall (%)": 60.0,
+        "F1-Score (%)": 57.14,
+        "Test Support (Images)": 40
+      },
+      {
+        "Class Index": 4,
+        "Raw Class Code": "12.Sicklepod_(Senna obtusifolia)",
+        "Common Name": "Sicklepod / Takla (Senna obtusifolia)",
+        "Scientific Name": "Senna obtusifolia (Cassia tora)",
+        "Precision (%)": 60.76,
+        "Recall (%)": 49.48,
+        "F1-Score (%)": 54.55,
+        "Test Support (Images)": 97
+      },
+      {
+        "Class Index": 5,
+        "Raw Class Code": "13.Harali_(Cynodon_dactylon)",
+        "Common Name": "Bermuda Grass / Doob Grass (Harali)",
+        "Scientific Name": "Cynodon dactylon",
+        "Precision (%)": 63.43,
+        "Recall (%)": 79.44,
+        "F1-Score (%)": 70.54,
+        "Test Support (Images)": 107
+      },
+      {
+        "Class Index": 6,
+        "Raw Class Code": "14.Dwarf_cassia_(Chamaecrista pumila)",
+        "Common Name": "Dwarf Cassia / Sensitive Partridge Pea",
+        "Scientific Name": "Chamaecrista pumila",
+        "Precision (%)": 90.27,
+        "Recall (%)": 85.2,
+        "F1-Score (%)": 87.66,
+        "Test Support (Images)": 196
+      },
+      {
+        "Class Index": 7,
+        "Raw Class Code": "15.Punarnava _(Boerhaavia diffusa)",
+        "Common Name": "Spreading Hogweed / Tarvine (Punarnava)",
+        "Scientific Name": "Boerhaavia diffusa",
+        "Precision (%)": 68.12,
+        "Recall (%)": 57.32,
+        "F1-Score (%)": 62.25,
+        "Test Support (Images)": 82
+      },
+      {
+        "Class Index": 8,
+        "Raw Class Code": "2.Lamber_Quarter_plant(Chenopodium )",
+        "Common Name": "Lamb's Quarters (Bathua / Chandan Batwa)",
+        "Scientific Name": "Chenopodium album",
+        "Precision (%)": 51.35,
+        "Recall (%)": 30.16,
+        "F1-Score (%)": 38.0,
+        "Test Support (Images)": 126
+      },
+      {
+        "Class Index": 9,
+        "Raw Class Code": "3.Little_Mallow(Malva parviflora)",
+        "Common Name": "Cheeseweed / Little Mallow",
+        "Scientific Name": "Malva parviflora",
+        "Precision (%)": 83.16,
+        "Recall (%)": 75.24,
+        "F1-Score (%)": 79.0,
+        "Test Support (Images)": 315
+      },
+      {
+        "Class Index": 10,
+        "Raw Class Code": "4.Moti_dudhi(Euphorbia_geneculata_L)",
+        "Common Name": "Wild Poinsettia (Moti Dudhi)",
+        "Scientific Name": "Euphorbia geniculata (heterophylla)",
+        "Precision (%)": 86.32,
+        "Recall (%)": 81.15,
+        "F1-Score (%)": 83.66,
+        "Test Support (Images)": 451
+      },
+      {
+        "Class Index": 11,
+        "Raw Class Code": "5.Obscure_morning _glory(Ipomoea obscura)",
+        "Common Name": "Obscure Morning Glory",
+        "Scientific Name": "Ipomoea obscura",
+        "Precision (%)": 64.98,
+        "Recall (%)": 73.17,
+        "F1-Score (%)": 68.83,
+        "Test Support (Images)": 246
+      },
+      {
+        "Class Index": 12,
+        "Raw Class Code": "6.Asian_Pigeonwings_(Clitoria Ternatea)",
+        "Common Name": "Asian Pigeonwings / Butterfly Pea (Aparajita)",
+        "Scientific Name": "Clitoria ternatea",
+        "Precision (%)": 59.73,
+        "Recall (%)": 87.25,
+        "F1-Score (%)": 70.92,
+        "Test Support (Images)": 102
+      },
+      {
+        "Class Index": 13,
+        "Raw Class Code": "7.Bilayat_(Mexicana_Argemone)",
+        "Common Name": "Mexican Prickly Poppy (Bilayat / Satyanashi)",
+        "Scientific Name": "Argemone mexicana",
+        "Precision (%)": 90.65,
+        "Recall (%)": 97.67,
+        "F1-Score (%)": 94.03,
+        "Test Support (Images)": 129
+      },
+      {
+        "Class Index": 14,
+        "Raw Class Code": "8.Choti_dudhi_(Euphorbia_hirta)",
+        "Common Name": "Asthma Plant / Garden Spurge (Choti Dudhi)",
+        "Scientific Name": "Euphorbia hirta",
+        "Precision (%)": 92.73,
+        "Recall (%)": 58.62,
+        "F1-Score (%)": 71.83,
+        "Test Support (Images)": 87
+      },
+      {
+        "Class Index": 15,
+        "Raw Class Code": "9.Digitaria_SP_(Digitaria Sanguinalis )",
+        "Common Name": "Crabgrass / Large Crabgrass",
+        "Scientific Name": "Digitaria sanguinalis",
+        "Precision (%)": 72.4,
+        "Recall (%)": 68.09,
+        "F1-Score (%)": 70.18,
+        "Test Support (Images)": 235
+      }
+    ],
+    "confusion_matrix_raw_plot": "C:\\Users\\ASUS\\Desktop\\Weed_Pest_ViT\\reports\\weed\\weed_confusion_matrix_test.png",
+    "confusion_matrix_norm_plot": "C:\\Users\\ASUS\\Desktop\\Weed_Pest_ViT\\reports\\weed\\weed_confusion_matrix_normalized_test.png",
+    "csv_report": "C:\\Users\\ASUS\\Desktop\\Weed_Pest_ViT\\reports\\weed\\weed_classification_report_test.csv",
+    "txt_report": "C:\\Users\\ASUS\\Desktop\\Weed_Pest_ViT\\reports\\weed\\weed_classification_report_test.txt"
+  },
+  "pest_test": {
+    "task": "Insect Pest Classification",
+    "dataset_split": "test",
+    "samples_evaluated": 4392,
+    "classes_count": 83,
+    "untrained_classes_excluded": 13,
+    "untrained_images_excluded": 52,
+    "overall_accuracy": 0.49977231329690347,
+    "macro_precision": 0.3913022543429856,
+    "macro_recall": 0.3196461028273746,
+    "macro_f1_score": 0.3103135020047916,
+    "weighted_precision": 0.48505342451578265,
+    "weighted_recall": 0.49977231329690347,
+    "weighted_f1_score": 0.46496077069796105,
+    "per_class_metrics": [
+      {
+        "Class Index": 0,
+        "Raw Class Code": "class_0",
+        "Common Name": "Rice Leaf Roller",
+        "Benchmark ID": "IP102 #0",
+        "Precision (%)": 61.76,
+        "Recall (%)": 53.85,
+        "F1-Score (%)": 57.53,
+        "Test Support (Images)": 39
+      },
+      {
+        "Class Index": 1,
+        "Raw Class Code": "class_1",
+        "Common Name": "Rice Leaf Caterpillar",
+        "Benchmark ID": "IP102 #1",
+        "Precision (%)": 100.0,
+        "Recall (%)": 7.69,
+        "F1-Score (%)": 14.29,
+        "Test Support (Images)": 26
+      },
+      {
+        "Class Index": 2,
+        "Raw Class Code": "class_10",
+        "Common Name": "Rice Water Weevil",
+        "Benchmark ID": "IP102 #10",
+        "Precision (%)": 50.0,
+        "Recall (%)": 10.0,
+        "F1-Score (%)": 16.67,
+        "Test Support (Images)": 30
+      },
+      {
+        "Class Index": 3,
+        "Raw Class Code": "class_100",
+        "Common Name": "Sternochetus Frigidus (Mango Fruit Weevil)",
+        "Benchmark ID": "IP102 #100",
+        "Precision (%)": 100.0,
+        "Recall (%)": 8.33,
+        "F1-Score (%)": 15.38,
+        "Test Support (Images)": 12
+      },
+      {
+        "Class Index": 4,
+        "Raw Class Code": "class_101",
+        "Common Name": "Cicadellidae (Leafhopper Specie)",
+        "Benchmark ID": "IP102 #101",
+        "Precision (%)": 65.03,
+        "Recall (%)": 84.65,
+        "F1-Score (%)": 73.55,
+        "Test Support (Images)": 593
+      },
+      {
+        "Class Index": 5,
+        "Raw Class Code": "class_11",
+        "Common Name": "Rice Leafhopper",
+        "Benchmark ID": "IP102 #11",
+        "Precision (%)": 50.0,
+        "Recall (%)": 17.39,
+        "F1-Score (%)": 25.81,
+        "Test Support (Images)": 23
+      },
+      {
+        "Class Index": 6,
+        "Raw Class Code": "class_13",
+        "Common Name": "Rice Shell Pest",
+        "Benchmark ID": "IP102 #13",
+        "Precision (%)": 0.0,
+        "Recall (%)": 0.0,
+        "F1-Score (%)": 0.0,
+        "Test Support (Images)": 7
+      },
+      {
+        "Class Index": 7,
+        "Raw Class Code": "class_14",
+        "Common Name": "Grub (White Grub)",
+        "Benchmark ID": "IP102 #14",
+        "Precision (%)": 69.23,
+        "Recall (%)": 83.9,
+        "F1-Score (%)": 75.86,
+        "Test Support (Images)": 118
+      },
+      {
+        "Class Index": 8,
+        "Raw Class Code": "class_15",
+        "Common Name": "Mole Cricket",
+        "Benchmark ID": "IP102 #15",
+        "Precision (%)": 67.66,
+        "Recall (%)": 77.27,
+        "F1-Score (%)": 72.15,
+        "Test Support (Images)": 176
+      },
+      {
+        "Class Index": 9,
+        "Raw Class Code": "class_16",
+        "Common Name": "Wireworm",
+        "Benchmark ID": "IP102 #16",
+        "Precision (%)": 62.3,
+        "Recall (%)": 69.72,
+        "F1-Score (%)": 65.8,
+        "Test Support (Images)": 109
+      },
+      {
+        "Class Index": 10,
+        "Raw Class Code": "class_17",
+        "Common Name": "White Margined Moth",
+        "Benchmark ID": "IP102 #17",
+        "Precision (%)": 7.14,
+        "Recall (%)": 7.69,
+        "F1-Score (%)": 7.41,
+        "Test Support (Images)": 13
+      },
+      {
+        "Class Index": 11,
+        "Raw Class Code": "class_18",
+        "Common Name": "Black Cutworm",
+        "Benchmark ID": "IP102 #18",
+        "Precision (%)": 24.6,
+        "Recall (%)": 68.66,
+        "F1-Score (%)": 36.22,
+        "Test Support (Images)": 67
+      },
+      {
+        "Class Index": 12,
+        "Raw Class Code": "class_19",
+        "Common Name": "Large Cutworm",
+        "Benchmark ID": "IP102 #19",
+        "Precision (%)": 20.0,
+        "Recall (%)": 5.0,
+        "F1-Score (%)": 8.0,
+        "Test Support (Images)": 40
+      },
+      {
+        "Class Index": 13,
+        "Raw Class Code": "class_20",
+        "Common Name": "Yellow Cutworm",
+        "Benchmark ID": "IP102 #20",
+        "Precision (%)": 0.0,
+        "Recall (%)": 0.0,
+        "F1-Score (%)": 0.0,
+        "Test Support (Images)": 43
+      },
+      {
+        "Class Index": 14,
+        "Raw Class Code": "class_21",
+        "Common Name": "Red Spider Mite",
+        "Benchmark ID": "IP102 #21",
+        "Precision (%)": 53.57,
+        "Recall (%)": 40.54,
+        "F1-Score (%)": 46.15,
+        "Test Support (Images)": 37
+      },
+      {
+        "Class Index": 15,
+        "Raw Class Code": "class_22",
+        "Common Name": "Corn Borer",
+        "Benchmark ID": "IP102 #22",
+        "Precision (%)": 37.14,
+        "Recall (%)": 43.33,
+        "F1-Score (%)": 40.0,
+        "Test Support (Images)": 90
+      },
+      {
+        "Class Index": 16,
+        "Raw Class Code": "class_23",
+        "Common Name": "Army Worm",
+        "Benchmark ID": "IP102 #23",
+        "Precision (%)": 12.5,
+        "Recall (%)": 12.2,
+        "F1-Score (%)": 12.35,
+        "Test Support (Images)": 41
+      },
+      {
+        "Class Index": 17,
+        "Raw Class Code": "class_24",
+        "Common Name": "Aphids",
+        "Benchmark ID": "IP102 #24",
+        "Precision (%)": 56.74,
+        "Recall (%)": 64.18,
+        "F1-Score (%)": 60.23,
+        "Test Support (Images)": 282
+      },
+      {
+        "Class Index": 18,
+        "Raw Class Code": "class_25",
+        "Common Name": "Potosia Brevitarsis",
+        "Benchmark ID": "IP102 #25",
+        "Precision (%)": 56.0,
+        "Recall (%)": 59.57,
+        "F1-Score (%)": 57.73,
+        "Test Support (Images)": 47
+      },
+      {
+        "Class Index": 19,
+        "Raw Class Code": "class_26",
+        "Common Name": "Peach Borer",
+        "Benchmark ID": "IP102 #26",
+        "Precision (%)": 69.57,
+        "Recall (%)": 32.0,
+        "F1-Score (%)": 43.84,
+        "Test Support (Images)": 50
+      },
+      {
+        "Class Index": 20,
+        "Raw Class Code": "class_27",
+        "Common Name": "English Grain Aphid",
+        "Benchmark ID": "IP102 #27",
+        "Precision (%)": 25.0,
+        "Recall (%)": 26.67,
+        "F1-Score (%)": 25.81,
+        "Test Support (Images)": 60
+      },
+      {
+        "Class Index": 21,
+        "Raw Class Code": "class_28",
+        "Common Name": "Greenbug Aphid",
+        "Benchmark ID": "IP102 #28",
+        "Precision (%)": 0.0,
+        "Recall (%)": 0.0,
+        "F1-Score (%)": 0.0,
+        "Test Support (Images)": 12
+      },
+      {
+        "Class Index": 22,
+        "Raw Class Code": "class_29",
+        "Common Name": "Bird Cherry-Oat Aphid",
+        "Benchmark ID": "IP102 #29",
+        "Precision (%)": 100.0,
+        "Recall (%)": 7.14,
+        "F1-Score (%)": 13.33,
+        "Test Support (Images)": 28
+      },
+      {
+        "Class Index": 23,
+        "Raw Class Code": "class_3",
+        "Common Name": "Asiatic Rice Borer",
+        "Benchmark ID": "IP102 #3",
+        "Precision (%)": 44.44,
+        "Recall (%)": 11.76,
+        "F1-Score (%)": 18.6,
+        "Test Support (Images)": 34
+      },
+      {
+        "Class Index": 24,
+        "Raw Class Code": "class_31",
+        "Common Name": "Penthaleus Major (Blue Oat Mite)",
+        "Benchmark ID": "IP102 #31",
+        "Precision (%)": 50.0,
+        "Recall (%)": 35.71,
+        "F1-Score (%)": 41.67,
+        "Test Support (Images)": 14
+      },
+      {
+        "Class Index": 25,
+        "Raw Class Code": "class_32",
+        "Common Name": "Longlegged Spider Mite",
+        "Benchmark ID": "IP102 #32",
+        "Precision (%)": 0.0,
+        "Recall (%)": 0.0,
+        "F1-Score (%)": 0.0,
+        "Test Support (Images)": 15
+      },
+      {
+        "Class Index": 26,
+        "Raw Class Code": "class_33",
+        "Common Name": "Wheat Phloeothrips",
+        "Benchmark ID": "IP102 #33",
+        "Precision (%)": 81.82,
+        "Recall (%)": 40.91,
+        "F1-Score (%)": 54.55,
+        "Test Support (Images)": 22
+      },
+      {
+        "Class Index": 27,
+        "Raw Class Code": "class_34",
+        "Common Name": "Wheat Sawfly",
+        "Benchmark ID": "IP102 #34",
+        "Precision (%)": 25.0,
+        "Recall (%)": 6.9,
+        "F1-Score (%)": 10.81,
+        "Test Support (Images)": 29
+      },
+      {
+        "Class Index": 28,
+        "Raw Class Code": "class_36",
+        "Common Name": "Beet Fly (Mangold Fly)",
+        "Benchmark ID": "IP102 #36",
+        "Precision (%)": 0.0,
+        "Recall (%)": 0.0,
+        "F1-Score (%)": 0.0,
+        "Test Support (Images)": 7
+      },
+      {
+        "Class Index": 29,
+        "Raw Class Code": "class_37",
+        "Common Name": "Flea Beetle",
+        "Benchmark ID": "IP102 #37",
+        "Precision (%)": 38.31,
+        "Recall (%)": 79.73,
+        "F1-Score (%)": 51.75,
+        "Test Support (Images)": 74
+      },
+      {
+        "Class Index": 30,
+        "Raw Class Code": "class_38",
+        "Common Name": "Cabbage Army Worm",
+        "Benchmark ID": "IP102 #38",
+        "Precision (%)": 9.09,
+        "Recall (%)": 1.79,
+        "F1-Score (%)": 2.99,
+        "Test Support (Images)": 56
+      },
+      {
+        "Class Index": 31,
+        "Raw Class Code": "class_39",
+        "Common Name": "Beet Army Worm",
+        "Benchmark ID": "IP102 #39",
+        "Precision (%)": 36.27,
+        "Recall (%)": 44.58,
+        "F1-Score (%)": 40.0,
+        "Test Support (Images)": 83
+      },
+      {
+        "Class Index": 32,
+        "Raw Class Code": "class_4",
+        "Common Name": "Yellow Rice Borer",
+        "Benchmark ID": "IP102 #4",
+        "Precision (%)": 16.13,
+        "Recall (%)": 31.25,
+        "F1-Score (%)": 21.28,
+        "Test Support (Images)": 16
+      },
+      {
+        "Class Index": 33,
+        "Raw Class Code": "class_40",
+        "Common Name": "Beet Spot Fly",
+        "Benchmark ID": "IP102 #40",
+        "Precision (%)": 23.08,
+        "Recall (%)": 21.43,
+        "F1-Score (%)": 22.22,
+        "Test Support (Images)": 14
+      },
+      {
+        "Class Index": 34,
+        "Raw Class Code": "class_41",
+        "Common Name": "Meadow Moth",
+        "Benchmark ID": "IP102 #41",
+        "Precision (%)": 50.0,
+        "Recall (%)": 20.0,
+        "F1-Score (%)": 28.57,
+        "Test Support (Images)": 20
+      },
+      {
+        "Class Index": 35,
+        "Raw Class Code": "class_42",
+        "Common Name": "Beet Weevil",
+        "Benchmark ID": "IP102 #42",
+        "Precision (%)": 44.44,
+        "Recall (%)": 12.9,
+        "F1-Score (%)": 20.0,
+        "Test Support (Images)": 31
+      },
+      {
+        "Class Index": 36,
+        "Raw Class Code": "class_43",
+        "Common Name": "Serica Orientalis Motschulsky",
+        "Benchmark ID": "IP102 #43",
+        "Precision (%)": 28.95,
+        "Recall (%)": 61.11,
+        "F1-Score (%)": 39.29,
+        "Test Support (Images)": 18
+      },
+      {
+        "Class Index": 37,
+        "Raw Class Code": "class_44",
+        "Common Name": "Alfalfa Weevil",
+        "Benchmark ID": "IP102 #44",
+        "Precision (%)": 0.0,
+        "Recall (%)": 0.0,
+        "F1-Score (%)": 0.0,
+        "Test Support (Images)": 19
+      },
+      {
+        "Class Index": 38,
+        "Raw Class Code": "class_45",
+        "Common Name": "Flax Budworm",
+        "Benchmark ID": "IP102 #45",
+        "Precision (%)": 11.84,
+        "Recall (%)": 10.59,
+        "F1-Score (%)": 11.18,
+        "Test Support (Images)": 85
+      },
+      {
+        "Class Index": 39,
+        "Raw Class Code": "class_46",
+        "Common Name": "Alfalfa Plant Bug",
+        "Benchmark ID": "IP102 #46",
+        "Precision (%)": 33.33,
+        "Recall (%)": 19.57,
+        "F1-Score (%)": 24.66,
+        "Test Support (Images)": 46
+      },
+      {
+        "Class Index": 40,
+        "Raw Class Code": "class_47",
+        "Common Name": "Tarnished Plant Bug",
+        "Benchmark ID": "IP102 #47",
+        "Precision (%)": 27.85,
+        "Recall (%)": 30.99,
+        "F1-Score (%)": 29.33,
+        "Test Support (Images)": 71
+      },
+      {
+        "Class Index": 41,
+        "Raw Class Code": "class_48",
+        "Common Name": "Locustoidea (Locust / Grasshopper)",
+        "Benchmark ID": "IP102 #48",
+        "Precision (%)": 50.0,
+        "Recall (%)": 10.09,
+        "F1-Score (%)": 16.79,
+        "Test Support (Images)": 109
+      },
+      {
+        "Class Index": 42,
+        "Raw Class Code": "class_49",
+        "Common Name": "Lytta Polita",
+        "Benchmark ID": "IP102 #49",
+        "Precision (%)": 19.51,
+        "Recall (%)": 15.69,
+        "F1-Score (%)": 17.39,
+        "Test Support (Images)": 51
+      },
+      {
+        "Class Index": 43,
+        "Raw Class Code": "class_5",
+        "Common Name": "Rice Gall Midge",
+        "Benchmark ID": "IP102 #5",
+        "Precision (%)": 70.59,
+        "Recall (%)": 63.16,
+        "F1-Score (%)": 66.67,
+        "Test Support (Images)": 19
+      },
+      {
+        "Class Index": 44,
+        "Raw Class Code": "class_50",
+        "Common Name": "Legume Blister Beetle",
+        "Benchmark ID": "IP102 #50",
+        "Precision (%)": 51.14,
+        "Recall (%)": 46.88,
+        "F1-Score (%)": 48.91,
+        "Test Support (Images)": 96
+      },
+      {
+        "Class Index": 45,
+        "Raw Class Code": "class_51",
+        "Common Name": "Blister Beetle",
+        "Benchmark ID": "IP102 #51",
+        "Precision (%)": 43.64,
+        "Recall (%)": 64.14,
+        "F1-Score (%)": 51.94,
+        "Test Support (Images)": 198
+      },
+      {
+        "Class Index": 46,
+        "Raw Class Code": "class_53",
+        "Common Name": "Odontothrips Loti",
+        "Benchmark ID": "IP102 #53",
+        "Precision (%)": 80.0,
+        "Recall (%)": 30.77,
+        "F1-Score (%)": 44.44,
+        "Test Support (Images)": 13
+      },
+      {
+        "Class Index": 47,
+        "Raw Class Code": "class_54",
+        "Common Name": "Thrips",
+        "Benchmark ID": "IP102 #54",
+        "Precision (%)": 100.0,
+        "Recall (%)": 11.11,
+        "F1-Score (%)": 20.0,
+        "Test Support (Images)": 9
+      },
+      {
+        "Class Index": 48,
+        "Raw Class Code": "class_56",
+        "Common Name": "Pieris Canidia (Indian Cabbage White)",
+        "Benchmark ID": "IP102 #56",
+        "Precision (%)": 0.0,
+        "Recall (%)": 0.0,
+        "F1-Score (%)": 0.0,
+        "Test Support (Images)": 11
+      },
+      {
+        "Class Index": 49,
+        "Raw Class Code": "class_57",
+        "Common Name": "Apolygus Lucorum (Green Plant Bug)",
+        "Benchmark ID": "IP102 #57",
+        "Precision (%)": 0.0,
+        "Recall (%)": 0.0,
+        "F1-Score (%)": 0.0,
+        "Test Support (Images)": 7
+      },
+      {
+        "Class Index": 50,
+        "Raw Class Code": "class_58",
+        "Common Name": "Limacodidae (Slug Moth)",
+        "Benchmark ID": "IP102 #58",
+        "Precision (%)": 0.0,
+        "Recall (%)": 0.0,
+        "F1-Score (%)": 0.0,
+        "Test Support (Images)": 47
+      },
+      {
+        "Class Index": 51,
+        "Raw Class Code": "class_6",
+        "Common Name": "Rice Stemfly",
+        "Benchmark ID": "IP102 #6",
+        "Precision (%)": 25.0,
+        "Recall (%)": 33.33,
+        "F1-Score (%)": 28.57,
+        "Test Support (Images)": 6
+      },
+      {
+        "Class Index": 52,
+        "Raw Class Code": "class_62",
+        "Common Name": "Oides Decempunctata (Leaf Beetle)",
+        "Benchmark ID": "IP102 #62",
+        "Precision (%)": 66.67,
+        "Recall (%)": 97.14,
+        "F1-Score (%)": 79.07,
+        "Test Support (Images)": 35
+      },
+      {
+        "Class Index": 53,
+        "Raw Class Code": "class_64",
+        "Common Name": "Pseudococcus Comstocki (Mealybug)",
+        "Benchmark ID": "IP102 #64",
+        "Precision (%)": 39.13,
+        "Recall (%)": 69.23,
+        "F1-Score (%)": 50.0,
+        "Test Support (Images)": 13
+      },
+      {
+        "Class Index": 54,
+        "Raw Class Code": "class_65",
+        "Common Name": "Parathrene Regalis (Clearwing Moth)",
+        "Benchmark ID": "IP102 #65",
+        "Precision (%)": 12.5,
+        "Recall (%)": 16.67,
+        "F1-Score (%)": 14.29,
+        "Test Support (Images)": 6
+      },
+      {
+        "Class Index": 55,
+        "Raw Class Code": "class_66",
+        "Common Name": "Ampelophaga (Grape Sphinx Moth)",
+        "Benchmark ID": "IP102 #66",
+        "Precision (%)": 57.14,
+        "Recall (%)": 85.71,
+        "F1-Score (%)": 68.57,
+        "Test Support (Images)": 56
+      },
+      {
+        "Class Index": 56,
+        "Raw Class Code": "class_67",
+        "Common Name": "Lycorma Delicatula (Spotted Lanternfly)",
+        "Benchmark ID": "IP102 #67",
+        "Precision (%)": 79.17,
+        "Recall (%)": 83.82,
+        "F1-Score (%)": 81.43,
+        "Test Support (Images)": 68
+      },
+      {
+        "Class Index": 57,
+        "Raw Class Code": "class_68",
+        "Common Name": "Xylotrechus (Longhorn Beetle)",
+        "Benchmark ID": "IP102 #68",
+        "Precision (%)": 47.37,
+        "Recall (%)": 58.06,
+        "F1-Score (%)": 52.17,
+        "Test Support (Images)": 31
+      },
+      {
+        "Class Index": 58,
+        "Raw Class Code": "class_69",
+        "Common Name": "Cicadella Viridis (Green Leafhopper)",
+        "Benchmark ID": "IP102 #69",
+        "Precision (%)": 50.0,
+        "Recall (%)": 53.66,
+        "F1-Score (%)": 51.76,
+        "Test Support (Images)": 41
+      },
+      {
+        "Class Index": 59,
+        "Raw Class Code": "class_7",
+        "Common Name": "Brown Plant Hopper",
+        "Benchmark ID": "IP102 #7",
+        "Precision (%)": 0.0,
+        "Recall (%)": 0.0,
+        "F1-Score (%)": 0.0,
+        "Test Support (Images)": 22
+      },
+      {
+        "Class Index": 60,
+        "Raw Class Code": "class_70",
+        "Common Name": "Miridae (Plant Bug)",
+        "Benchmark ID": "IP102 #70",
+        "Precision (%)": 55.5,
+        "Recall (%)": 43.7,
+        "F1-Score (%)": 48.9,
+        "Test Support (Images)": 254
+      },
+      {
+        "Class Index": 61,
+        "Raw Class Code": "class_71",
+        "Common Name": "Trialeurodes Vaporariorum (Whitefly)",
+        "Benchmark ID": "IP102 #71",
+        "Precision (%)": 56.25,
+        "Recall (%)": 39.13,
+        "F1-Score (%)": 46.15,
+        "Test Support (Images)": 23
+      },
+      {
+        "Class Index": 62,
+        "Raw Class Code": "class_73",
+        "Common Name": "Papilio Xuthus (Citrus Swallowtail)",
+        "Benchmark ID": "IP102 #73",
+        "Precision (%)": 53.85,
+        "Recall (%)": 31.82,
+        "F1-Score (%)": 40.0,
+        "Test Support (Images)": 22
+      },
+      {
+        "Class Index": 63,
+        "Raw Class Code": "class_74",
+        "Common Name": "Panonychus Citri (Citrus Red Mite)",
+        "Benchmark ID": "IP102 #74",
+        "Precision (%)": 25.0,
+        "Recall (%)": 7.14,
+        "F1-Score (%)": 11.11,
+        "Test Support (Images)": 14
+      },
+      {
+        "Class Index": 64,
+        "Raw Class Code": "class_76",
+        "Common Name": "Icerya Purchasi (Cottony Cushion Scale)",
+        "Benchmark ID": "IP102 #76",
+        "Precision (%)": 61.43,
+        "Recall (%)": 72.88,
+        "F1-Score (%)": 66.67,
+        "Test Support (Images)": 59
+      },
+      {
+        "Class Index": 65,
+        "Raw Class Code": "class_77",
+        "Common Name": "Unaspis Yanonensis (Arrowhead Scale)",
+        "Benchmark ID": "IP102 #77",
+        "Precision (%)": 85.71,
+        "Recall (%)": 52.94,
+        "F1-Score (%)": 65.45,
+        "Test Support (Images)": 102
+      },
+      {
+        "Class Index": 66,
+        "Raw Class Code": "class_78",
+        "Common Name": "Ceroplastes Rubens (Red Wax Scale)",
+        "Benchmark ID": "IP102 #78",
+        "Precision (%)": 55.56,
+        "Recall (%)": 76.47,
+        "F1-Score (%)": 64.36,
+        "Test Support (Images)": 85
+      },
+      {
+        "Class Index": 67,
+        "Raw Class Code": "class_79",
+        "Common Name": "Chrysomphalus Aonidum (Florida Red Scale)",
+        "Benchmark ID": "IP102 #79",
+        "Precision (%)": 16.0,
+        "Recall (%)": 10.26,
+        "F1-Score (%)": 12.5,
+        "Test Support (Images)": 39
+      },
+      {
+        "Class Index": 68,
+        "Raw Class Code": "class_8",
+        "Common Name": "White Backed Plant Hopper",
+        "Benchmark ID": "IP102 #8",
+        "Precision (%)": 17.39,
+        "Recall (%)": 25.0,
+        "F1-Score (%)": 20.51,
+        "Test Support (Images)": 16
+      },
+      {
+        "Class Index": 69,
+        "Raw Class Code": "class_81",
+        "Common Name": "Nipaecoccus Vastator (Spherical Mealybug)",
+        "Benchmark ID": "IP102 #81",
+        "Precision (%)": 0.0,
+        "Recall (%)": 0.0,
+        "F1-Score (%)": 0.0,
+        "Test Support (Images)": 12
+      },
+      {
+        "Class Index": 70,
+        "Raw Class Code": "class_82",
+        "Common Name": "Aleurocanthus Spiniferus (Spiny Blackfly)",
+        "Benchmark ID": "IP102 #82",
+        "Precision (%)": 25.45,
+        "Recall (%)": 51.85,
+        "F1-Score (%)": 34.15,
+        "Test Support (Images)": 27
+      },
+      {
+        "Class Index": 71,
+        "Raw Class Code": "class_83",
+        "Common Name": "Tetradacus Cirotvor (Chinese Citrus Fly)",
+        "Benchmark ID": "IP102 #83",
+        "Precision (%)": 50.0,
+        "Recall (%)": 15.38,
+        "F1-Score (%)": 23.53,
+        "Test Support (Images)": 13
+      },
+      {
+        "Class Index": 72,
+        "Raw Class Code": "class_84",
+        "Common Name": "Dacus Dorsalis (Oriental Fruit Fly)",
+        "Benchmark ID": "IP102 #84",
+        "Precision (%)": 39.29,
+        "Recall (%)": 42.31,
+        "F1-Score (%)": 40.74,
+        "Test Support (Images)": 26
+      },
+      {
+        "Class Index": 73,
+        "Raw Class Code": "class_85",
+        "Common Name": "Bactrocera Tsuneonis (Japanese Fruit Fly)",
+        "Benchmark ID": "IP102 #85",
+        "Precision (%)": 0.0,
+        "Recall (%)": 0.0,
+        "F1-Score (%)": 0.0,
+        "Test Support (Images)": 6
+      },
+      {
+        "Class Index": 74,
+        "Raw Class Code": "class_86",
+        "Common Name": "Prodenia Litura (Tobacco Cutworm)",
+        "Benchmark ID": "IP102 #86",
+        "Precision (%)": 28.18,
+        "Recall (%)": 36.47,
+        "F1-Score (%)": 31.79,
+        "Test Support (Images)": 85
+      },
+      {
+        "Class Index": 75,
+        "Raw Class Code": "class_87",
+        "Common Name": "Adristyrannus",
+        "Benchmark ID": "IP102 #87",
+        "Precision (%)": 35.0,
+        "Recall (%)": 25.93,
+        "F1-Score (%)": 29.79,
+        "Test Support (Images)": 27
+      },
+      {
+        "Class Index": 76,
+        "Raw Class Code": "class_9",
+        "Common Name": "Small Brown Plant Hopper",
+        "Benchmark ID": "IP102 #9",
+        "Precision (%)": 0.0,
+        "Recall (%)": 0.0,
+        "F1-Score (%)": 0.0,
+        "Test Support (Images)": 12
+      },
+      {
+        "Class Index": 77,
+        "Raw Class Code": "class_92",
+        "Common Name": "Scirtothrips Dorsalis (Chilli Thrips)",
+        "Benchmark ID": "IP102 #92",
+        "Precision (%)": 0.0,
+        "Recall (%)": 0.0,
+        "F1-Score (%)": 0.0,
+        "Test Support (Images)": 15
+      },
+      {
+        "Class Index": 78,
+        "Raw Class Code": "class_94",
+        "Common Name": "Lawana Imitata (Flatid Planthopper)",
+        "Benchmark ID": "IP102 #94",
+        "Precision (%)": 51.16,
+        "Recall (%)": 75.86,
+        "F1-Score (%)": 61.11,
+        "Test Support (Images)": 29
+      },
+      {
+        "Class Index": 79,
+        "Raw Class Code": "class_95",
+        "Common Name": "Salurnis Marginella",
+        "Benchmark ID": "IP102 #95",
+        "Precision (%)": 46.94,
+        "Recall (%)": 62.16,
+        "F1-Score (%)": 53.49,
+        "Test Support (Images)": 37
+      },
+      {
+        "Class Index": 80,
+        "Raw Class Code": "class_96",
+        "Common Name": "Deporaus Marginatus (Mango Leaf-Cutting Weevil)",
+        "Benchmark ID": "IP102 #96",
+        "Precision (%)": 100.0,
+        "Recall (%)": 7.69,
+        "F1-Score (%)": 14.29,
+        "Test Support (Images)": 13
+      },
+      {
+        "Class Index": 81,
+        "Raw Class Code": "class_97",
+        "Common Name": "Chlumetia Transversa (Mango Shoot Borer)",
+        "Benchmark ID": "IP102 #97",
+        "Precision (%)": 0.0,
+        "Recall (%)": 0.0,
+        "F1-Score (%)": 0.0,
+        "Test Support (Images)": 12
+      },
+      {
+        "Class Index": 82,
+        "Raw Class Code": "class_99",
+        "Common Name": "Rhytidodera Bowrinii (Mango Stem Borer)",
+        "Benchmark ID": "IP102 #99",
+        "Precision (%)": 44.44,
+        "Recall (%)": 27.59,
+        "F1-Score (%)": 34.04,
+        "Test Support (Images)": 29
+      }
+    ],
+    "confusion_matrix_raw_plot": "C:\\Users\\ASUS\\Desktop\\Weed_Pest_ViT\\reports\\pest\\pest_confusion_matrix_test.png",
+    "confusion_matrix_norm_plot": "C:\\Users\\ASUS\\Desktop\\Weed_Pest_ViT\\reports\\pest\\pest_confusion_matrix_normalized_test.png",
+    "csv_report": "C:\\Users\\ASUS\\Desktop\\Weed_Pest_ViT\\reports\\pest\\pest_classification_report_test.csv",
+    "txt_report": "C:\\Users\\ASUS\\Desktop\\Weed_Pest_ViT\\reports\\pest\\pest_classification_report_test.txt"
+  }
+}

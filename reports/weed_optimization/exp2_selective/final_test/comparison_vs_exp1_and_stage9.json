@@ -1,0 +1,39 @@
+{
+  "stage9_baseline": {
+    "test_accuracy": 0.941279,
+    "macro_precision": 0.925933,
+    "macro_recall": 0.93255,
+    "macro_f1": 0.928836,
+    "weighted_f1": 0.941039
+  },
+  "experiment1_ema": {
+    "test_accuracy": 0.945448,
+    "macro_precision": 0.939768,
+    "macro_recall": 0.939794,
+    "macro_f1": 0.939665,
+    "weighted_f1": 0.945328,
+    "val_accuracy": 0.944619,
+    "val_macro_f1": 0.934199
+  },
+  "experiment2_selective": {
+    "test_accuracy": 0.942321,
+    "macro_precision": 0.936124,
+    "macro_recall": 0.934774,
+    "macro_f1": 0.93527,
+    "weighted_f1": 0.942138,
+    "val_accuracy": 0.94636,
+    "val_macro_f1": 0.936112
+  },
+  "deltas_vs_exp1": {
+    "accuracy_delta": -0.003127,
+    "macro_precision_delta": -0.003644,
+    "macro_recall_delta": -0.00502,
+    "macro_f1_delta": -0.004395,
+    "weighted_f1_delta": -0.00319
+  },
+  "deltas_vs_stage9": {
+    "accuracy_delta": 0.001042,
+    "macro_f1_delta": 0.006434
+  },
+  "reached_95_percent": false
+}

@@ -1,0 +1,95 @@
+EXPERIMENT P-1: PEST CLASSIFICATION TEST REPORT
+Model: MobileNetV3-Small (Pretrained ImageNet-1K, 224x224)
+Checkpoint: C:\Users\ASUS\Desktop\Weed_Pest_ViT\checkpoints\pest_p1\best_model.pth
+Test Accuracy: 74.00%
+Macro F1-Score: 63.24%
+
+                                                            precision    recall  f1-score   support
+
+                                class_0 (Rice Leaf Roller)       0.81      0.90      0.85        39
+                           class_1 (Rice Leaf Caterpillar)       0.50      0.31      0.38        26
+                              class_10 (Rice Water Weevil)       0.63      0.73      0.68        30
+    class_100 (Sternochetus Frigidus (Mango Fruit Weevil))       0.75      0.50      0.60        12
+              class_101 (Cicadellidae (Leafhopper Specie))       0.92      0.95      0.93       593
+                                class_11 (Rice Leafhopper)       0.55      0.48      0.51        23
+                                class_13 (Rice Shell Pest)       0.60      0.43      0.50         7
+                              class_14 (Grub (White Grub))       0.90      0.97      0.93       118
+                                   class_15 (Mole Cricket)       0.97      0.98      0.97       176
+                                       class_16 (Wireworm)       0.94      0.91      0.93       109
+                            class_17 (White Margined Moth)       0.14      0.15      0.15        13
+                                  class_18 (Black Cutworm)       0.53      0.40      0.46        67
+                                  class_19 (Large Cutworm)       0.23      0.25      0.24        40
+                                 class_20 (Yellow Cutworm)       0.33      0.40      0.36        43
+                                class_21 (Red Spider Mite)       0.68      0.57      0.62        37
+                                     class_22 (Corn Borer)       0.70      0.77      0.73        90
+                                      class_23 (Army Worm)       0.42      0.46      0.44        41
+                                         class_24 (Aphids)       0.81      0.84      0.82       282
+                            class_25 (Potosia Brevitarsis)       0.91      0.87      0.89        47
+                                    class_26 (Peach Borer)       0.78      0.80      0.79        50
+                            class_27 (English Grain Aphid)       0.45      0.52      0.48        60
+                                 class_28 (Greenbug Aphid)       0.18      0.25      0.21        12
+                          class_29 (Bird Cherry-Oat Aphid)       0.18      0.07      0.10        28
+                              class_3 (Asiatic Rice Borer)       0.55      0.65      0.59        34
+               class_31 (Penthaleus Major (Blue Oat Mite))       0.86      0.86      0.86        14
+                         class_32 (Longlegged Spider Mite)       0.56      0.60      0.58        15
+                             class_33 (Wheat Phloeothrips)       0.59      0.59      0.59        22
+                                   class_34 (Wheat Sawfly)       0.80      0.83      0.81        29
+                         class_36 (Beet Fly (Mangold Fly))       0.40      0.29      0.33         7
+                                    class_37 (Flea Beetle)       0.88      0.91      0.89        74
+                              class_38 (Cabbage Army Worm)       0.34      0.39      0.36        56
+                                 class_39 (Beet Army Worm)       0.50      0.52      0.51        83
+                               class_4 (Yellow Rice Borer)       0.71      0.62      0.67        16
+                                  class_40 (Beet Spot Fly)       0.62      0.93      0.74        14
+                                    class_41 (Meadow Moth)       0.75      0.60      0.67        20
+                                    class_42 (Beet Weevil)       0.62      0.74      0.68        31
+                  class_43 (Serica Orientalis Motschulsky)       0.72      0.72      0.72        18
+                                 class_44 (Alfalfa Weevil)       0.56      0.47      0.51        19
+                                   class_45 (Flax Budworm)       0.43      0.41      0.42        85
+                              class_46 (Alfalfa Plant Bug)       0.43      0.52      0.47        46
+                            class_47 (Tarnished Plant Bug)       0.61      0.61      0.61        71
+             class_48 (Locustoidea (Locust / Grasshopper))       0.65      0.67      0.66       109
+                                   class_49 (Lytta Polita)       0.44      0.47      0.45        51
+                                 class_5 (Rice Gall Midge)       1.00      0.95      0.97        19
+                          class_50 (Legume Blister Beetle)       0.63      0.60      0.62        96
+                                 class_51 (Blister Beetle)       0.78      0.81      0.80       198
+                              class_53 (Odontothrips Loti)       0.91      0.77      0.83        13
+                                         class_54 (Thrips)       0.40      0.44      0.42         9
+          class_56 (Pieris Canidia (Indian Cabbage White))       0.33      0.27      0.30        11
+             class_57 (Apolygus Lucorum (Green Plant Bug))       1.00      0.29      0.44         7
+                        class_58 (Limacodidae (Slug Moth))       0.26      0.19      0.22        47
+                                    class_6 (Rice Stemfly)       0.71      0.83      0.77         6
+              class_62 (Oides Decempunctata (Leaf Beetle))       1.00      0.97      0.99        35
+              class_64 (Pseudococcus Comstocki (Mealybug))       1.00      0.85      0.92        13
+            class_65 (Parathrene Regalis (Clearwing Moth))       0.83      0.83      0.83         6
+                class_66 (Ampelophaga (Grape Sphinx Moth))       0.87      0.93      0.90        56
+        class_67 (Lycorma Delicatula (Spotted Lanternfly))       1.00      0.99      0.99        68
+                  class_68 (Xylotrechus (Longhorn Beetle))       0.90      0.90      0.90        31
+           class_69 (Cicadella Viridis (Green Leafhopper))       0.79      0.63      0.70        41
+                              class_7 (Brown Plant Hopper)       0.64      0.41      0.50        22
+                            class_70 (Miridae (Plant Bug))       0.85      0.79      0.82       254
+           class_71 (Trialeurodes Vaporariorum (Whitefly))       0.68      0.57      0.62        23
+            class_73 (Papilio Xuthus (Citrus Swallowtail))       0.60      0.68      0.64        22
+             class_74 (Panonychus Citri (Citrus Red Mite))       0.38      0.43      0.40        14
+        class_76 (Icerya Purchasi (Cottony Cushion Scale))       0.84      0.95      0.89        59
+           class_77 (Unaspis Yanonensis (Arrowhead Scale))       0.93      0.69      0.79       102
+             class_78 (Ceroplastes Rubens (Red Wax Scale))       0.87      0.93      0.90        85
+      class_79 (Chrysomphalus Aonidum (Florida Red Scale))       0.74      0.72      0.73        39
+                       class_8 (White Backed Plant Hopper)       0.35      0.38      0.36        16
+      class_81 (Nipaecoccus Vastator (Spherical Mealybug))       0.71      1.00      0.83        12
+      class_82 (Aleurocanthus Spiniferus (Spiny Blackfly))       0.84      0.96      0.90        27
+       class_83 (Tetradacus Cirotvor (Chinese Citrus Fly))       0.44      0.31      0.36        13
+            class_84 (Dacus Dorsalis (Oriental Fruit Fly))       0.81      0.81      0.81        26
+      class_85 (Bactrocera Tsuneonis (Japanese Fruit Fly))       0.25      0.17      0.20         6
+              class_86 (Prodenia Litura (Tobacco Cutworm))       0.59      0.53      0.56        85
+                                  class_87 (Adristyrannus)       0.75      0.78      0.76        27
+                        class_9 (Small Brown Plant Hopper)       0.14      0.17      0.15        12
+          class_92 (Scirtothrips Dorsalis (Chilli Thrips))       0.35      0.40      0.38        15
+            class_94 (Lawana Imitata (Flatid Planthopper))       0.88      0.76      0.81        29
+                            class_95 (Salurnis Marginella)       0.82      0.89      0.86        37
+class_96 (Deporaus Marginatus (Mango Leaf-Cutting Weevil))       0.67      0.77      0.71        13
+       class_97 (Chlumetia Transversa (Mango Shoot Borer))       0.50      0.42      0.45        12
+        class_99 (Rhytidodera Bowrinii (Mango Stem Borer))       0.72      0.72      0.72        29
+
+                                                  accuracy                           0.74      4392
+                                                 macro avg       0.65      0.63      0.63      4392
+                                              weighted avg       0.74      0.74      0.74      4392

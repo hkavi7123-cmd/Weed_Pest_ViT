@@ -1,0 +1,22 @@
+{
+  "timestamp": "2026-11-12 12:16:44",
+  "checkpoint": "C:\\Users\\ASUS\\Desktop\\Weed_Pest_ViT\\checkpoints\\pest_vit\\best_model.pth",
+  "architecture": "deit_tiny_patch16_224",
+  "num_classes": 83,
+  "total_val_samples": 2606,
+  "correct_samples": 1850,
+  "error_samples": 756,
+  "accuracy": 0.7099,
+  "macro_precision": 0.583681,
+  "macro_recall": 0.565376,
+  "macro_f1": 0.559939,
+  "weighted_f1": 0.707305,
+  "zero_recall_classes_count": 4,
+  "zero_recall_classes": [
+    "class_13",
+    "class_29",
+    "class_44",
+    "class_57"
+  ],
+  "sub_50_classes_count": 31
+}

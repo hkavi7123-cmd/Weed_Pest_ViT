@@ -1,0 +1,28 @@
+{
+  "stage9_baseline_val": {
+    "accuracy": 0.940439,
+    "macro_f1": 0.927914
+  },
+  "exp1_ema_val": {
+    "accuracy": 0.944619,
+    "macro_f1": 0.934199
+  },
+  "exp2_selective_val": {
+    "accuracy": 0.94636,
+    "macro_f1": 0.936112
+  },
+  "exp3_deit_small_val": {
+    "accuracy": 0.939046,
+    "macro_precision": 0.929519,
+    "macro_recall": 0.927995,
+    "macro_f1": 0.928375
+  },
+  "deltas_vs_exp1": {
+    "accuracy_delta": -0.005573,
+    "macro_f1_delta": -0.005824
+  },
+  "deltas_vs_stage9": {
+    "accuracy_delta": -0.001393,
+    "macro_f1_delta": 0.000461
+  }
+}

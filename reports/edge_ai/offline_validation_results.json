@@ -1,0 +1,581 @@
+{
+  "timestamp": "2026-11-10 11:07:07",
+  "hardware": {
+    "gpu_name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "has_cuda": true,
+    "vram_total_gb": 4.0,
+    "os": "win32"
+  },
+  "models": {
+    "Weed ViT (DeiT-Tiny)": {
+      "task": "weed",
+      "arch": "DeiT-Tiny Patch16-224",
+      "input_size": 224,
+      "num_classes": 16,
+      "pytorch_file_size_mb": 21.13,
+      "torchscript_file_size_mb": 21.45,
+      "engines": {
+        "PyTorch": {
+          "gpu": {
+            "load_time_ms": 434.83,
+            "ram_before_mb": 655.11,
+            "ram_after_mb": 803.05,
+            "ram_delta_mb": 147.94,
+            "vram_alloc_mb": 21.11,
+            "vram_peak_mb": 21.11,
+            "bs1": {
+              "mean_ms": 17.62,
+              "median_ms": 16.95,
+              "p95_ms": 21.01,
+              "min_ms": 15.45,
+              "max_ms": 22.6,
+              "std_ms": 1.63,
+              "throughput_fps": 56.7
+            },
+            "bs16": {
+              "mean_ms": 21.54,
+              "median_ms": 21.8,
+              "p95_ms": 23.04,
+              "min_ms": 19.37,
+              "max_ms": 23.28,
+              "std_ms": 1.34,
+              "throughput_fps": 743.0
+            }
+          },
+          "cpu": {
+            "load_time_ms": 187.09,
+            "ram_before_mb": 1035.62,
+            "ram_after_mb": 1051.65,
+            "ram_delta_mb": 16.02,
+            "bs1": {
+              "mean_ms": 36.49,
+              "median_ms": 30.45,
+              "p95_ms": 66.84,
+              "min_ms": 24.45,
+              "max_ms": 106.82,
+              "std_ms": 17.32,
+              "throughput_fps": 27.4
+            },
+            "bs16": {
+              "mean_ms": 270.56,
+              "median_ms": 276.62,
+              "p95_ms": 290.77,
+              "min_ms": 248.06,
+              "max_ms": 294.42,
+              "std_ms": 17.03,
+              "throughput_fps": 59.1
+            }
+          }
+        },
+        "TorchScript": {
+          "gpu": {
+            "load_time_ms": 447.58,
+            "ram_before_mb": 1063.68,
+            "ram_after_mb": 1047.86,
+            "ram_delta_mb": -15.82,
+            "vram_alloc_mb": 29.23,
+            "vram_peak_mb": 29.23,
+            "bs1": {
+              "mean_ms": 10.72,
+              "median_ms": 9.55,
+              "p95_ms": 16.15,
+              "min_ms": 8.43,
+              "max_ms": 19.41,
+              "std_ms": 2.7,
+              "throughput_fps": 93.3
+            },
+            "bs16": {
+              "mean_ms": 20.22,
+              "median_ms": 20.31,
+              "p95_ms": 21.2,
+              "min_ms": 19.57,
+              "max_ms": 21.55,
+              "std_ms": 0.61,
+              "throughput_fps": 791.4
+            }
+          },
+          "cpu": {
+            "load_time_ms": 315.36,
+            "ram_before_mb": 1088.92,
+            "ram_after_mb": 1108.22,
+            "ram_delta_mb": 19.3,
+            "bs1": {
+              "mean_ms": 20.06,
+              "median_ms": 19.93,
+              "p95_ms": 21.27,
+              "min_ms": 18.92,
+              "max_ms": 22.43,
+              "std_ms": 0.87,
+              "throughput_fps": 49.8
+            },
+            "bs16": {
+              "mean_ms": 251.91,
+              "median_ms": 256.9,
+              "p95_ms": 263.05,
+              "min_ms": 232.03,
+              "max_ms": 263.71,
+              "std_ms": 11.29,
+              "throughput_fps": 63.5
+            }
+          }
+        }
+      }
+    },
+    "Pest ViT (DeiT-Tiny)": {
+      "task": "pest",
+      "arch": "DeiT-Tiny Patch16-224",
+      "input_size": 224,
+      "num_classes": 83,
+      "pytorch_file_size_mb": 21.18,
+      "torchscript_file_size_mb": 21.5,
+      "engines": {
+        "PyTorch": {
+          "gpu": {
+            "load_time_ms": 219.44,
+            "ram_before_mb": 1108.74,
+            "ram_after_mb": 1093.72,
+            "ram_delta_mb": -15.02,
+            "vram_alloc_mb": 29.28,
+            "vram_peak_mb": 29.28,
+            "bs1": {
+              "mean_ms": 21.27,
+              "median_ms": 20.16,
+              "p95_ms": 27.27,
+              "min_ms": 17.53,
+              "max_ms": 33.15,
+              "std_ms": 3.14,
+              "throughput_fps": 47.0
+            },
+            "bs16": {
+              "mean_ms": 21.57,
+              "median_ms": 20.79,
+              "p95_ms": 23.95,
+              "min_ms": 20.17,
+              "max_ms": 24.87,
+              "std_ms": 1.39,
+              "throughput_fps": 741.8
+            }
+          },
+          "cpu": {
+            "load_time_ms": 198.39,
+            "ram_before_mb": 1093.72,
+            "ram_after_mb": 1112.8,
+            "ram_delta_mb": 19.07,
+            "bs1": {
+              "mean_ms": 33.09,
+              "median_ms": 32.31,
+              "p95_ms": 37.37,
+              "min_ms": 29.13,
+              "max_ms": 38.38,
+              "std_ms": 2.62,
+              "throughput_fps": 30.2
+            },
+            "bs16": {
+              "mean_ms": 299.92,
+              "median_ms": 309.97,
+              "p95_ms": 319.76,
+              "min_ms": 255.96,
+              "max_ms": 320.24,
+              "std_ms": 23.5,
+              "throughput_fps": 53.3
+            }
+          }
+        },
+        "TorchScript": {
+          "gpu": {
+            "load_time_ms": 298.06,
+            "ram_before_mb": 1133.75,
+            "ram_after_mb": 1088.05,
+            "ram_delta_mb": -45.7,
+            "vram_alloc_mb": 29.28,
+            "vram_peak_mb": 29.28,
+            "bs1": {
+              "mean_ms": 13.12,
+              "median_ms": 10.99,
+              "p95_ms": 25.24,
+              "min_ms": 9.76,
+              "max_ms": 35.7,
+              "std_ms": 5.68,
+              "throughput_fps": 76.2
+            },
+            "bs16": {
+              "mean_ms": 20.48,
+              "median_ms": 20.22,
+              "p95_ms": 24.21,
+              "min_ms": 18.4,
+              "max_ms": 24.21,
+              "std_ms": 1.8,
+              "throughput_fps": 781.3
+            }
+          },
+          "cpu": {
+            "load_time_ms": 224.74,
+            "ram_before_mb": 1088.68,
+            "ram_after_mb": 1110.07,
+            "ram_delta_mb": 21.39,
+            "bs1": {
+              "mean_ms": 23.81,
+              "median_ms": 23.89,
+              "p95_ms": 25.77,
+              "min_ms": 22.01,
+              "max_ms": 26.34,
+              "std_ms": 1.13,
+              "throughput_fps": 42.0
+            },
+            "bs16": {
+              "mean_ms": 311.42,
+              "median_ms": 288.19,
+              "p95_ms": 444.24,
+              "min_ms": 255.36,
+              "max_ms": 499.62,
+              "std_ms": 75.86,
+              "throughput_fps": 51.4
+            }
+          }
+        }
+      }
+    },
+    "Weed Baseline CNN": {
+      "task": "weed",
+      "arch": "MobileNetV3-Small",
+      "input_size": 224,
+      "num_classes": 16,
+      "pytorch_file_size_mb": 5.98,
+      "torchscript_file_size_mb": 6.23,
+      "engines": {
+        "PyTorch": {
+          "gpu": {
+            "load_time_ms": 156.85,
+            "ram_before_mb": 1116.47,
+            "ram_after_mb": 1082.66,
+            "ram_delta_mb": -33.81,
+            "vram_alloc_mb": 14.08,
+            "vram_peak_mb": 14.08,
+            "bs1": {
+              "mean_ms": 18.92,
+              "median_ms": 18.92,
+              "p95_ms": 21.72,
+              "min_ms": 14.04,
+              "max_ms": 23.2,
+              "std_ms": 1.87,
+              "throughput_fps": 52.9
+            },
+            "bs16": {
+              "mean_ms": 23.04,
+              "median_ms": 22.46,
+              "p95_ms": 29.0,
+              "min_ms": 18.28,
+              "max_ms": 30.65,
+              "std_ms": 3.54,
+              "throughput_fps": 694.3
+            }
+          },
+          "cpu": {
+            "load_time_ms": 106.08,
+            "ram_before_mb": 1162.75,
+            "ram_after_mb": 1163.11,
+            "ram_delta_mb": 0.37,
+            "bs1": {
+              "mean_ms": 19.04,
+              "median_ms": 19.28,
+              "p95_ms": 22.76,
+              "min_ms": 15.18,
+              "max_ms": 23.41,
+              "std_ms": 2.75,
+              "throughput_fps": 52.5
+            },
+            "bs16": {
+              "mean_ms": 90.15,
+              "median_ms": 87.38,
+              "p95_ms": 98.87,
+              "min_ms": 79.61,
+              "max_ms": 99.49,
+              "std_ms": 6.63,
+              "throughput_fps": 177.5
+            }
+          }
+        },
+        "TorchScript": {
+          "gpu": {
+            "load_time_ms": 348.56,
+            "ram_before_mb": 1176.82,
+            "ram_after_mb": 1154.15,
+            "ram_delta_mb": -22.67,
+            "vram_alloc_mb": 14.08,
+            "vram_peak_mb": 14.08,
+            "bs1": {
+              "mean_ms": 10.38,
+              "median_ms": 9.66,
+              "p95_ms": 14.12,
+              "min_ms": 6.86,
+              "max_ms": 17.48,
+              "std_ms": 2.7,
+              "throughput_fps": 96.4
+            },
+            "bs16": {
+              "mean_ms": 9.41,
+              "median_ms": 8.98,
+              "p95_ms": 11.82,
+              "min_ms": 7.4,
+              "max_ms": 12.03,
+              "std_ms": 1.6,
+              "throughput_fps": 1700.5
+            }
+          },
+          "cpu": {
+            "load_time_ms": 226.8,
+            "ram_before_mb": 1168.51,
+            "ram_after_mb": 1174.48,
+            "ram_delta_mb": 5.96,
+            "bs1": {
+              "mean_ms": 13.42,
+              "median_ms": 13.43,
+              "p95_ms": 15.93,
+              "min_ms": 11.21,
+              "max_ms": 16.12,
+              "std_ms": 1.44,
+              "throughput_fps": 74.5
+            },
+            "bs16": {
+              "mean_ms": 57.86,
+              "median_ms": 57.17,
+              "p95_ms": 68.1,
+              "min_ms": 48.54,
+              "max_ms": 69.46,
+              "std_ms": 7.52,
+              "throughput_fps": 276.5
+            }
+          }
+        }
+      }
+    },
+    "Pest Baseline CNN": {
+      "task": "pest",
+      "arch": "MobileNetV3-Small",
+      "input_size": 160,
+      "num_classes": 83,
+      "pytorch_file_size_mb": 6.25,
+      "torchscript_file_size_mb": 6.5,
+      "engines": {
+        "PyTorch": {
+          "gpu": {
+            "load_time_ms": 219.13,
+            "ram_before_mb": 1196.56,
+            "ram_after_mb": 1182.27,
+            "ram_delta_mb": -14.3,
+            "vram_alloc_mb": 14.34,
+            "vram_peak_mb": 14.34,
+            "bs1": {
+              "mean_ms": 19.21,
+              "median_ms": 19.79,
+              "p95_ms": 21.94,
+              "min_ms": 14.92,
+              "max_ms": 24.18,
+              "std_ms": 2.12,
+              "throughput_fps": 52.1
+            },
+            "bs16": {
+              "mean_ms": 17.52,
+              "median_ms": 13.84,
+              "p95_ms": 30.86,
+              "min_ms": 12.2,
+              "max_ms": 30.89,
+              "std_ms": 6.24,
+              "throughput_fps": 913.1
+            }
+          },
+          "cpu": {
+            "load_time_ms": 90.16,
+            "ram_before_mb": 1182.31,
+            "ram_after_mb": 1182.43,
+            "ram_delta_mb": 0.12,
+            "bs1": {
+              "mean_ms": 15.25,
+              "median_ms": 15.33,
+              "p95_ms": 16.34,
+              "min_ms": 13.22,
+              "max_ms": 16.49,
+              "std_ms": 0.88,
+              "throughput_fps": 65.6
+            },
+            "bs16": {
+              "mean_ms": 43.97,
+              "median_ms": 44.22,
+              "p95_ms": 45.73,
+              "min_ms": 42.07,
+              "max_ms": 46.13,
+              "std_ms": 1.31,
+              "throughput_fps": 363.9
+            }
+          }
+        },
+        "TorchScript": {
+          "gpu": {
+            "load_time_ms": 207.72,
+            "ram_before_mb": 1208.77,
+            "ram_after_mb": 1174.17,
+            "ram_delta_mb": -34.6,
+            "vram_alloc_mb": 14.34,
+            "vram_peak_mb": 14.34,
+            "bs1": {
+              "mean_ms": 11.56,
+              "median_ms": 11.44,
+              "p95_ms": 13.55,
+              "min_ms": 9.72,
+              "max_ms": 15.43,
+              "std_ms": 1.26,
+              "throughput_fps": 86.5
+            },
+            "bs16": {
+              "mean_ms": 21.39,
+              "median_ms": 25.32,
+              "p95_ms": 29.5,
+              "min_ms": 12.52,
+              "max_ms": 29.87,
+              "std_ms": 6.99,
+              "throughput_fps": 747.9
+            }
+          },
+          "cpu": {
+            "load_time_ms": 304.82,
+            "ram_before_mb": 1184.71,
+            "ram_after_mb": 1190.11,
+            "ram_delta_mb": 5.4,
+            "bs1": {
+              "mean_ms": 9.85,
+              "median_ms": 9.93,
+              "p95_ms": 11.11,
+              "min_ms": 8.53,
+              "max_ms": 11.29,
+              "std_ms": 0.73,
+              "throughput_fps": 101.5
+            },
+            "bs16": {
+              "mean_ms": 39.54,
+              "median_ms": 40.27,
+              "p95_ms": 41.81,
+              "min_ms": 35.35,
+              "max_ms": 42.09,
+              "std_ms": 2.13,
+              "throughput_fps": 404.7
+            }
+          }
+        }
+      }
+    },
+    "Pest P-1 Improved CNN": {
+      "task": "pest",
+      "arch": "MobileNetV3-Small",
+      "input_size": 224,
+      "num_classes": 83,
+      "pytorch_file_size_mb": 6.25,
+      "torchscript_file_size_mb": 6.51,
+      "engines": {
+        "PyTorch": {
+          "gpu": {
+            "load_time_ms": 157.8,
+            "ram_before_mb": 1211.82,
+            "ram_after_mb": 1197.22,
+            "ram_delta_mb": -14.6,
+            "vram_alloc_mb": 14.34,
+            "vram_peak_mb": 14.34,
+            "bs1": {
+              "mean_ms": 15.15,
+              "median_ms": 15.8,
+              "p95_ms": 18.83,
+              "min_ms": 10.5,
+              "max_ms": 19.54,
+              "std_ms": 2.69,
+              "throughput_fps": 66.0
+            },
+            "bs16": {
+              "mean_ms": 14.09,
+              "median_ms": 14.34,
+              "p95_ms": 14.96,
+              "min_ms": 11.76,
+              "max_ms": 16.25,
+              "std_ms": 0.99,
+              "throughput_fps": 1135.7
+            }
+          },
+          "cpu": {
+            "load_time_ms": 106.25,
+            "ram_before_mb": 1197.22,
+            "ram_after_mb": 1197.14,
+            "ram_delta_mb": -0.09,
+            "bs1": {
+              "mean_ms": 19.79,
+              "median_ms": 19.22,
+              "p95_ms": 24.6,
+              "min_ms": 15.77,
+              "max_ms": 25.39,
+              "std_ms": 3.13,
+              "throughput_fps": 50.5
+            },
+            "bs16": {
+              "mean_ms": 66.33,
+              "median_ms": 64.96,
+              "p95_ms": 77.05,
+              "min_ms": 55.56,
+              "max_ms": 78.08,
+              "std_ms": 8.08,
+              "throughput_fps": 241.2
+            }
+          }
+        },
+        "TorchScript": {
+          "gpu": {
+            "load_time_ms": 342.21,
+            "ram_before_mb": 1250.24,
+            "ram_after_mb": 1200.59,
+            "ram_delta_mb": -49.65,
+            "vram_alloc_mb": 14.34,
+            "vram_peak_mb": 14.34,
+            "bs1": {
+              "mean_ms": 10.96,
+              "median_ms": 10.87,
+              "p95_ms": 13.0,
+              "min_ms": 9.48,
+              "max_ms": 13.92,
+              "std_ms": 1.15,
+              "throughput_fps": 91.2
+            },
+            "bs16": {
+              "mean_ms": 8.9,
+              "median_ms": 7.76,
+              "p95_ms": 13.75,
+              "min_ms": 7.28,
+              "max_ms": 14.42,
+              "std_ms": 2.17,
+              "throughput_fps": 1797.4
+            }
+          },
+          "cpu": {
+            "load_time_ms": 226.83,
+            "ram_before_mb": 1198.24,
+            "ram_after_mb": 1204.55,
+            "ram_delta_mb": 6.3,
+            "bs1": {
+              "mean_ms": 11.84,
+              "median_ms": 11.74,
+              "p95_ms": 13.03,
+              "min_ms": 10.96,
+              "max_ms": 14.59,
+              "std_ms": 0.76,
+              "throughput_fps": 84.5
+            },
+            "bs16": {
+              "mean_ms": 48.7,
+              "median_ms": 45.85,
+              "p95_ms": 59.68,
+              "min_ms": 44.24,
+              "max_ms": 64.06,
+              "std_ms": 6.21,
+              "throughput_fps": 328.5
+            }
+          }
+        }
+      }
+    }
+  }
+}

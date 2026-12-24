@@ -1,0 +1,1307 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="493.887969pt" height="424.9391pt" viewBox="0 0 493.887969 424.9391" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-10T09:53:51.673368</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 424.9391 
+L 493.887969 424.9391 
+L 493.887969 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 152.339102 303.114757 
+L 443.323281 303.114757 
+L 443.323281 16.84475 
+L 152.339102 16.84475 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#pd7e4d0c589)">
+    <image xlink:href="data:image/png;base64,
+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UwQsAAACAFMELAAAAgBTBCwAAAIAUwQsAAACAFMELAAAAgBTBCwAAAIAUwQsAAACAFMELAAAAgBTBCwAAAIAUwQsAAACAFMELAAAAgBTBCwAAAIAUwQsAAACAFMELAAAAgBTBCwAAAIAUwQsAAACAFMELAAAAgBTBCwAAAIAUwQsAAACAFMELAAAAgBTBCwAAAIAUwQsAAACAFMELAAAAgBTBCwAAAIAUwQsAAACAFMELAAAAgBTBCwAAAIAUwQsAAACAFMELAAAAgBTBCwAAAIAUwQsAAACAFMELAAAAgBTBCwAAAIAUwQsAAACAFMELAAAAgBTBCwAAAIAUwQsAAACAFMELAAAAgBTBCwAAAIAUwQsAAACAFMELAAAAgBTBCwAAAIAUwQsAAACAFMELAAAAgBTBCwAAAIAUwQsAAACAFMELAAAAgBTBCwAAAIAUwQsAAACAFMELAAAAgBTBCwAAAIAUwQsAAACAFMELAAAAgBTBCwAAAIAUwQsAAACAFMELAAAAgBTBCwAAAIAUwQsAAACAFMELAAAAgBTBCwAAAIAUwQsAAACAFMELAAAAgBTBCwAAAIAUwQsAAACAFMELAAAAgJRxvJlz9RDA4fDo399ZwwY/fPYZ+9pgjGFfAADAU8MJLwAAAABSBC8AAAAAUgQvAAAAAFIELwAAAABSBC8AAAAAUgQvAAAAAFIELwAAAABSBC8AAAAAUgQvAAAAAFIELwAAAABSBC8AAAAAUgQvAAAAAFIELwAAAABSBC8AAAAAUgQvAAAAAFIELwAAAABSBC8AAAAAUgQvAAAAAFIELwAAAABSBC8AAAAAUgQvAAAAAFIELwAAAABSBC8AAAAAUgQvAAAAAFIELwAAAABSBC8AAAAAUgQvAAAAAFIELwAAAABSBC8AAAAAUgQvAAAAAFIELwAAAABSBC8AAAAAUgQvAAAAAFIELwAAAABSBC8AAAAAUgQvAAAAAFIELwAAAABSBC8AAAAAUgQvAAAAAFIELwAAAABSBC8AAAAAUgQvAAAAAFIELwAAAABSBC8AAAAAUgQvAAAAAFIELwAAAABSBC8AAAAAUgQvAAAAAFIELwAAAABSBC8AAAAAUgQvAAAAAFIELwAAAABSBC8AAAAAUgQvAAAAAFIELwAAAABSBC8AAAAAUgQvAAAAAFIELwAAAABSBC8AAAAAUgQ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" id="imagee831c8534f" transform="scale(1 -1) translate(0 -286.08)" x="152.4" y="-16.9391" width="290.88" height="286.08"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m55c6d5804f" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m55c6d5804f" x="161.432357" y="303.114757" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 6.4px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif" transform="translate(98.204845 382.16963) rotate(-48)">0.Kena_(Commplina_benghalensio)</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m55c6d5804f" x="179.618868" y="303.114757" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 6.4px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif" transform="translate(122.69189 375.172178) rotate(-48)">1..Lavhala_(Cyperus_Rotundus)</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m55c6d5804f" x="197.80538" y="303.114757" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 6.4px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif" transform="translate(120.428432 397.886178) rotate(-48)">10.Gajar_gavat_(Parthenium hysterophorus)</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m55c6d5804f" x="215.991891" y="303.114757" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 6.4px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif" transform="translate(130.458241 406.943106) rotate(-48)">11.Graceful_Sandmart_(Euphorbia hypericifolia)</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m55c6d5804f" x="234.178402" y="303.114757" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 6.4px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif" transform="translate(175.824168 376.757306) rotate(-48)">12.Sicklepod_(Senna obtusifolia)</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m55c6d5804f" x="252.364913" y="303.114757" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 6.4px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif" transform="translate(197.700935 372.658862) rotate(-48)">13.Harali_(Cynodon_dactylon)</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#m55c6d5804f" x="270.551424" y="303.114757" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 6.4px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif" transform="translate(199.602815 390.744778) rotate(-48)">14.Dwarf_cassia_(Chamaecrista pumila)</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m55c6d5804f" x="288.737936" y="303.114757" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 6.4px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif" transform="translate(225.834952 381.809205) rotate(-48)">15.Punarnava _(Boerhaavia diffusa)</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#m55c6d5804f" x="306.924447" y="303.114757" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 6.4px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif" transform="translate(235.258529 391.541429) rotate(-48)">2.Lamber_Quarter_plant(Chenopodium )</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m55c6d5804f" x="325.110958" y="303.114757" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 6.4px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif" transform="translate(264.387333 379.388782) rotate(-48)">3.Little_Mallow(Malva parviflora)</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#m55c6d5804f" x="343.297469" y="303.114757" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 6.4px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif" transform="translate(272.938363 390.090067) rotate(-48)">4.Moti_dudhi(Euphorbia_geneculata_L)</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m55c6d5804f" x="361.48398" y="303.114757" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 6.4px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif" transform="translate(281.848717 400.392284) rotate(-48)">5.Obscure_morning _glory(Ipomoea obscura)</text>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#m55c6d5804f" x="379.670491" y="303.114757" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 6.4px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif" transform="translate(307.425107 392.184993) rotate(-48)">6.Asian_Pigeonwings_(Clitoria Ternatea)</text>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m55c6d5804f" x="397.857003" y="303.114757" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 6.4px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif" transform="translate(339.233779 377.05605) rotate(-48)">7.Bilayat_(Mexicana_Argemone)</text>
+     </g>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#m55c6d5804f" x="416.043514" y="303.114757" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="font-size: 6.4px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif" transform="translate(357.570844 376.888843) rotate(-48)">8.Choti_dudhi_(Euphorbia_hirta)</text>
+     </g>
+    </g>
+    <g id="xtick_16">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m55c6d5804f" x="434.230025" y="303.114757" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="font-size: 6.4px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif" transform="translate(365.527687 388.250041) rotate(-48)">9.Digitaria_SP_(Digitaria Sanguinalis )</text>
+     </g>
+    </g>
+    <g id="text_17">
+     <text style="font-size: 9px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle" x="297.831191" y="420.116717" transform="rotate(-0 297.831191 420.116717)">Predicted Class</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_17">
+      <defs>
+       <path id="m88d21ccf3f" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m88d21ccf3f" x="152.339102" y="25.790688" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_18">
+      <text style="font-size: 6.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: end" x="145.339102" y="28.047406" transform="rotate(-0 145.339102 28.047406)">0.Kena_(Commplina_benghalensio)</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m88d21ccf3f" x="152.339102" y="43.682563" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_19">
+      <text style="font-size: 6.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: end" x="145.339102" y="45.939282" transform="rotate(-0 145.339102 45.939282)">1..Lavhala_(Cyperus_Rotundus)</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#m88d21ccf3f" x="152.339102" y="61.574439" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_20">
+      <text style="font-size: 6.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: end" x="145.339102" y="63.832681" transform="rotate(-0 145.339102 63.832681)">10.Gajar_gavat_(Parthenium hysterophorus)</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#m88d21ccf3f" x="152.339102" y="79.466314" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_21">
+      <text style="font-size: 6.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: end" x="145.339102" y="81.723033" transform="rotate(-0 145.339102 81.723033)">11.Graceful_Sandmart_(Euphorbia hypericifolia)</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_21">
+      <g>
+       <use xlink:href="#m88d21ccf3f" x="152.339102" y="97.358189" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_22">
+      <text style="font-size: 6.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: end" x="145.339102" y="99.614908" transform="rotate(-0 145.339102 99.614908)">12.Sicklepod_(Senna obtusifolia)</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#m88d21ccf3f" x="152.339102" y="115.250065" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_23">
+      <text style="font-size: 6.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: end" x="145.339102" y="117.506784" transform="rotate(-0 145.339102 117.506784)">13.Harali_(Cynodon_dactylon)</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_23">
+      <g>
+       <use xlink:href="#m88d21ccf3f" x="152.339102" y="133.14194" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_24">
+      <text style="font-size: 6.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: end" x="145.339102" y="135.398659" transform="rotate(-0 145.339102 135.398659)">14.Dwarf_cassia_(Chamaecrista pumila)</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#m88d21ccf3f" x="152.339102" y="151.033816" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_25">
+      <text style="font-size: 6.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: end" x="145.339102" y="153.290534" transform="rotate(-0 145.339102 153.290534)">15.Punarnava _(Boerhaavia diffusa)</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_25">
+      <g>
+       <use xlink:href="#m88d21ccf3f" x="152.339102" y="168.925691" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_26">
+      <text style="font-size: 6.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: end" x="145.339102" y="171.18241" transform="rotate(-0 145.339102 171.18241)">2.Lamber_Quarter_plant(Chenopodium )</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#m88d21ccf3f" x="152.339102" y="186.817566" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_27">
+      <text style="font-size: 6.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: end" x="145.339102" y="189.074285" transform="rotate(-0 145.339102 189.074285)">3.Little_Mallow(Malva parviflora)</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_27">
+      <g>
+       <use xlink:href="#m88d21ccf3f" x="152.339102" y="204.709442" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_28">
+      <text style="font-size: 6.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: end" x="145.339102" y="206.966161" transform="rotate(-0 145.339102 206.966161)">4.Moti_dudhi(Euphorbia_geneculata_L)</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_28">
+      <g>
+       <use xlink:href="#m88d21ccf3f" x="152.339102" y="222.601317" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_29">
+      <text style="font-size: 6.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: end" x="145.339102" y="224.858036" transform="rotate(-0 145.339102 224.858036)">5.Obscure_morning _glory(Ipomoea obscura)</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_29">
+      <g>
+       <use xlink:href="#m88d21ccf3f" x="152.339102" y="240.493193" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_30">
+      <text style="font-size: 6.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: end" x="145.339102" y="242.749911" transform="rotate(-0 145.339102 242.749911)">6.Asian_Pigeonwings_(Clitoria Ternatea)</text>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_30">
+      <g>
+       <use xlink:href="#m88d21ccf3f" x="152.339102" y="258.385068" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_31">
+      <text style="font-size: 6.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: end" x="145.339102" y="260.641787" transform="rotate(-0 145.339102 260.641787)">7.Bilayat_(Mexicana_Argemone)</text>
+     </g>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_31">
+      <g>
+       <use xlink:href="#m88d21ccf3f" x="152.339102" y="276.276944" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_32">
+      <text style="font-size: 6.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: end" x="145.339102" y="278.533662" transform="rotate(-0 145.339102 278.533662)">8.Choti_dudhi_(Euphorbia_hirta)</text>
+     </g>
+    </g>
+    <g id="ytick_16">
+     <g id="line2d_32">
+      <g>
+       <use xlink:href="#m88d21ccf3f" x="152.339102" y="294.168819" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_33">
+      <text style="font-size: 6.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: end" x="145.339102" y="296.425538" transform="rotate(-0 145.339102 296.425538)">9.Digitaria_SP_(Digitaria Sanguinalis )</text>
+     </g>
+    </g>
+    <g id="text_34">
+     <text style="font-size: 9px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle" x="9.129375" y="159.979753" transform="rotate(-90 9.129375 159.979753)">True Class</text>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 152.339102 303.114757 
+L 152.339102 16.84475 
+" style="fill: none; stroke: #334155; stroke-width: 0.75; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 443.323281 303.114757 
+L 443.323281 16.84475 
+" style="fill: none; stroke: #334155; stroke-width: 0.75; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 152.339102 303.114757 
+L 443.323281 303.114757 
+" style="fill: none; stroke: #334155; stroke-width: 0.75; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 152.339102 16.84475 
+L 443.323281 16.84475 
+" style="fill: none; stroke: #334155; stroke-width: 0.75; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_35">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #ffffff" x="161.432357" y="27.221108" transform="rotate(-0 161.432357 27.221108)">229</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="179.618868" y="27.10392" transform="rotate(-0 179.618868 27.10392)">0</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="197.80538" y="27.10392" transform="rotate(-0 197.80538 27.10392)">0</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="215.991891" y="27.10392" transform="rotate(-0 215.991891 27.10392)">0</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="234.178402" y="27.271059" transform="rotate(-0 234.178402 27.271059)">2</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="252.364913" y="27.10392" transform="rotate(-0 252.364913 27.10392)">0</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="270.551424" y="27.10392" transform="rotate(-0 270.551424 27.10392)">0</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="288.737936" y="27.10392" transform="rotate(-0 288.737936 27.10392)">0</text>
+   </g>
+   <g id="text_43">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="306.924447" y="27.221108" transform="rotate(-0 306.924447 27.221108)">10</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="325.110958" y="27.271059" transform="rotate(-0 325.110958 27.271059)">2</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="343.297469" y="27.271059" transform="rotate(-0 343.297469 27.271059)">5</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="361.48398" y="27.271059" transform="rotate(-0 361.48398 27.271059)">5</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="379.670491" y="27.10392" transform="rotate(-0 379.670491 27.10392)">0</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="397.857003" y="27.10392" transform="rotate(-0 397.857003 27.10392)">0</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="416.043514" y="27.10392" transform="rotate(-0 416.043514 27.10392)">0</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="434.230025" y="27.271059" transform="rotate(-0 434.230025 27.271059)">3</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="161.432357" y="44.995796" transform="rotate(-0 161.432357 44.995796)">0</text>
+   </g>
+   <g id="text_52">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="179.618868" y="45.112983" transform="rotate(-0 179.618868 45.112983)">165</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="197.80538" y="44.995796" transform="rotate(-0 197.80538 44.995796)">0</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="215.991891" y="44.995796" transform="rotate(-0 215.991891 44.995796)">0</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="234.178402" y="44.995796" transform="rotate(-0 234.178402 44.995796)">0</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="252.364913" y="45.162934" transform="rotate(-0 252.364913 45.162934)">1</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="270.551424" y="44.995796" transform="rotate(-0 270.551424 44.995796)">0</text>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="288.737936" y="44.995796" transform="rotate(-0 288.737936 44.995796)">0</text>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="306.924447" y="45.162934" transform="rotate(-0 306.924447 45.162934)">1</text>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="325.110958" y="45.162934" transform="rotate(-0 325.110958 45.162934)">1</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="343.297469" y="44.995796" transform="rotate(-0 343.297469 44.995796)">0</text>
+   </g>
+   <g id="text_62">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="361.48398" y="44.995796" transform="rotate(-0 361.48398 44.995796)">0</text>
+   </g>
+   <g id="text_63">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="379.670491" y="44.995796" transform="rotate(-0 379.670491 44.995796)">0</text>
+   </g>
+   <g id="text_64">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="397.857003" y="44.995796" transform="rotate(-0 397.857003 44.995796)">0</text>
+   </g>
+   <g id="text_65">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="416.043514" y="44.995796" transform="rotate(-0 416.043514 44.995796)">0</text>
+   </g>
+   <g id="text_66">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="434.230025" y="45.112983" transform="rotate(-0 434.230025 45.112983)">9</text>
+   </g>
+   <g id="text_67">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="161.432357" y="62.887671" transform="rotate(-0 161.432357 62.887671)">0</text>
+   </g>
+   <g id="text_68">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="179.618868" y="62.887671" transform="rotate(-0 179.618868 62.887671)">0</text>
+   </g>
+   <g id="text_69">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #ffffff" x="197.80538" y="63.004858" transform="rotate(-0 197.80538 63.004858)">228</text>
+   </g>
+   <g id="text_70">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="215.991891" y="62.887671" transform="rotate(-0 215.991891 62.887671)">0</text>
+   </g>
+   <g id="text_71">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="234.178402" y="62.887671" transform="rotate(-0 234.178402 62.887671)">0</text>
+   </g>
+   <g id="text_72">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="252.364913" y="62.887671" transform="rotate(-0 252.364913 62.887671)">0</text>
+   </g>
+   <g id="text_73">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="270.551424" y="63.05481" transform="rotate(-0 270.551424 63.05481)">2</text>
+   </g>
+   <g id="text_74">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="288.737936" y="63.05481" transform="rotate(-0 288.737936 63.05481)">1</text>
+   </g>
+   <g id="text_75">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="306.924447" y="63.05481" transform="rotate(-0 306.924447 63.05481)">1</text>
+   </g>
+   <g id="text_76">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="325.110958" y="62.887671" transform="rotate(-0 325.110958 62.887671)">0</text>
+   </g>
+   <g id="text_77">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="343.297469" y="62.887671" transform="rotate(-0 343.297469 62.887671)">0</text>
+   </g>
+   <g id="text_78">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="361.48398" y="62.887671" transform="rotate(-0 361.48398 62.887671)">0</text>
+   </g>
+   <g id="text_79">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="379.670491" y="62.887671" transform="rotate(-0 379.670491 62.887671)">0</text>
+   </g>
+   <g id="text_80">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="397.857003" y="62.887671" transform="rotate(-0 397.857003 62.887671)">0</text>
+   </g>
+   <g id="text_81">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="416.043514" y="62.887671" transform="rotate(-0 416.043514 62.887671)">0</text>
+   </g>
+   <g id="text_82">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="434.230025" y="62.887671" transform="rotate(-0 434.230025 62.887671)">0</text>
+   </g>
+   <g id="text_83">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="161.432357" y="80.779546" transform="rotate(-0 161.432357 80.779546)">0</text>
+   </g>
+   <g id="text_84">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="179.618868" y="80.779546" transform="rotate(-0 179.618868 80.779546)">0</text>
+   </g>
+   <g id="text_85">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="197.80538" y="80.779546" transform="rotate(-0 197.80538 80.779546)">0</text>
+   </g>
+   <g id="text_86">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="215.991891" y="80.896734" transform="rotate(-0 215.991891 80.896734)">37</text>
+   </g>
+   <g id="text_87">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="234.178402" y="80.946685" transform="rotate(-0 234.178402 80.946685)">2</text>
+   </g>
+   <g id="text_88">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="252.364913" y="80.779546" transform="rotate(-0 252.364913 80.779546)">0</text>
+   </g>
+   <g id="text_89">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="270.551424" y="80.779546" transform="rotate(-0 270.551424 80.779546)">0</text>
+   </g>
+   <g id="text_90">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="288.737936" y="80.779546" transform="rotate(-0 288.737936 80.779546)">0</text>
+   </g>
+   <g id="text_91">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="306.924447" y="80.779546" transform="rotate(-0 306.924447 80.779546)">0</text>
+   </g>
+   <g id="text_92">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="325.110958" y="80.779546" transform="rotate(-0 325.110958 80.779546)">0</text>
+   </g>
+   <g id="text_93">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="343.297469" y="80.779546" transform="rotate(-0 343.297469 80.779546)">0</text>
+   </g>
+   <g id="text_94">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="361.48398" y="80.779546" transform="rotate(-0 361.48398 80.779546)">0</text>
+   </g>
+   <g id="text_95">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="379.670491" y="80.779546" transform="rotate(-0 379.670491 80.779546)">0</text>
+   </g>
+   <g id="text_96">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="397.857003" y="80.779546" transform="rotate(-0 397.857003 80.779546)">0</text>
+   </g>
+   <g id="text_97">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="416.043514" y="80.946685" transform="rotate(-0 416.043514 80.946685)">1</text>
+   </g>
+   <g id="text_98">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="434.230025" y="80.779546" transform="rotate(-0 434.230025 80.779546)">0</text>
+   </g>
+   <g id="text_99">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="161.432357" y="98.671422" transform="rotate(-0 161.432357 98.671422)">0</text>
+   </g>
+   <g id="text_100">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="179.618868" y="98.671422" transform="rotate(-0 179.618868 98.671422)">0</text>
+   </g>
+   <g id="text_101">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="197.80538" y="98.83856" transform="rotate(-0 197.80538 98.83856)">1</text>
+   </g>
+   <g id="text_102">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="215.991891" y="98.671422" transform="rotate(-0 215.991891 98.671422)">0</text>
+   </g>
+   <g id="text_103">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="234.178402" y="98.788609" transform="rotate(-0 234.178402 98.788609)">91</text>
+   </g>
+   <g id="text_104">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="252.364913" y="98.671422" transform="rotate(-0 252.364913 98.671422)">0</text>
+   </g>
+   <g id="text_105">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="270.551424" y="98.83856" transform="rotate(-0 270.551424 98.83856)">2</text>
+   </g>
+   <g id="text_106">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="288.737936" y="98.671422" transform="rotate(-0 288.737936 98.671422)">0</text>
+   </g>
+   <g id="text_107">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="306.924447" y="98.83856" transform="rotate(-0 306.924447 98.83856)">1</text>
+   </g>
+   <g id="text_108">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="325.110958" y="98.671422" transform="rotate(-0 325.110958 98.671422)">0</text>
+   </g>
+   <g id="text_109">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="343.297469" y="98.671422" transform="rotate(-0 343.297469 98.671422)">0</text>
+   </g>
+   <g id="text_110">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="361.48398" y="98.83856" transform="rotate(-0 361.48398 98.83856)">1</text>
+   </g>
+   <g id="text_111">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="379.670491" y="98.83856" transform="rotate(-0 379.670491 98.83856)">1</text>
+   </g>
+   <g id="text_112">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="397.857003" y="98.671422" transform="rotate(-0 397.857003 98.671422)">0</text>
+   </g>
+   <g id="text_113">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="416.043514" y="98.671422" transform="rotate(-0 416.043514 98.671422)">0</text>
+   </g>
+   <g id="text_114">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="434.230025" y="98.671422" transform="rotate(-0 434.230025 98.671422)">0</text>
+   </g>
+   <g id="text_115">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="161.432357" y="116.563297" transform="rotate(-0 161.432357 116.563297)">0</text>
+   </g>
+   <g id="text_116">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="179.618868" y="116.730436" transform="rotate(-0 179.618868 116.730436)">2</text>
+   </g>
+   <g id="text_117">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="197.80538" y="116.563297" transform="rotate(-0 197.80538 116.563297)">0</text>
+   </g>
+   <g id="text_118">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="215.991891" y="116.563297" transform="rotate(-0 215.991891 116.563297)">0</text>
+   </g>
+   <g id="text_119">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="234.178402" y="116.563297" transform="rotate(-0 234.178402 116.563297)">0</text>
+   </g>
+   <g id="text_120">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="252.364913" y="116.680485" transform="rotate(-0 252.364913 116.680485)">96</text>
+   </g>
+   <g id="text_121">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="270.551424" y="116.563297" transform="rotate(-0 270.551424 116.563297)">0</text>
+   </g>
+   <g id="text_122">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="288.737936" y="116.563297" transform="rotate(-0 288.737936 116.563297)">0</text>
+   </g>
+   <g id="text_123">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="306.924447" y="116.730436" transform="rotate(-0 306.924447 116.730436)">1</text>
+   </g>
+   <g id="text_124">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="325.110958" y="116.563297" transform="rotate(-0 325.110958 116.563297)">0</text>
+   </g>
+   <g id="text_125">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="343.297469" y="116.563297" transform="rotate(-0 343.297469 116.563297)">0</text>
+   </g>
+   <g id="text_126">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="361.48398" y="116.563297" transform="rotate(-0 361.48398 116.563297)">0</text>
+   </g>
+   <g id="text_127">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="379.670491" y="116.563297" transform="rotate(-0 379.670491 116.563297)">0</text>
+   </g>
+   <g id="text_128">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="397.857003" y="116.563297" transform="rotate(-0 397.857003 116.563297)">0</text>
+   </g>
+   <g id="text_129">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="416.043514" y="116.563297" transform="rotate(-0 416.043514 116.563297)">0</text>
+   </g>
+   <g id="text_130">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="434.230025" y="116.680485" transform="rotate(-0 434.230025 116.680485)">8</text>
+   </g>
+   <g id="text_131">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="161.432357" y="134.455173" transform="rotate(-0 161.432357 134.455173)">0</text>
+   </g>
+   <g id="text_132">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="179.618868" y="134.622311" transform="rotate(-0 179.618868 134.622311)">1</text>
+   </g>
+   <g id="text_133">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="197.80538" y="134.455173" transform="rotate(-0 197.80538 134.455173)">0</text>
+   </g>
+   <g id="text_134">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="215.991891" y="134.455173" transform="rotate(-0 215.991891 134.455173)">0</text>
+   </g>
+   <g id="text_135">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="234.178402" y="134.622311" transform="rotate(-0 234.178402 134.622311)">1</text>
+   </g>
+   <g id="text_136">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="252.364913" y="134.455173" transform="rotate(-0 252.364913 134.455173)">0</text>
+   </g>
+   <g id="text_137">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="270.551424" y="134.57236" transform="rotate(-0 270.551424 134.57236)">192</text>
+   </g>
+   <g id="text_138">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="288.737936" y="134.455173" transform="rotate(-0 288.737936 134.455173)">0</text>
+   </g>
+   <g id="text_139">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="306.924447" y="134.455173" transform="rotate(-0 306.924447 134.455173)">0</text>
+   </g>
+   <g id="text_140">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="325.110958" y="134.455173" transform="rotate(-0 325.110958 134.455173)">0</text>
+   </g>
+   <g id="text_141">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="343.297469" y="134.455173" transform="rotate(-0 343.297469 134.455173)">0</text>
+   </g>
+   <g id="text_142">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="361.48398" y="134.455173" transform="rotate(-0 361.48398 134.455173)">0</text>
+   </g>
+   <g id="text_143">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="379.670491" y="134.455173" transform="rotate(-0 379.670491 134.455173)">0</text>
+   </g>
+   <g id="text_144">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="397.857003" y="134.622311" transform="rotate(-0 397.857003 134.622311)">2</text>
+   </g>
+   <g id="text_145">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="416.043514" y="134.455173" transform="rotate(-0 416.043514 134.455173)">0</text>
+   </g>
+   <g id="text_146">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="434.230025" y="134.455173" transform="rotate(-0 434.230025 134.455173)">0</text>
+   </g>
+   <g id="text_147">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="161.432357" y="152.347048" transform="rotate(-0 161.432357 152.347048)">0</text>
+   </g>
+   <g id="text_148">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="179.618868" y="152.347048" transform="rotate(-0 179.618868 152.347048)">0</text>
+   </g>
+   <g id="text_149">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="197.80538" y="152.514187" transform="rotate(-0 197.80538 152.514187)">1</text>
+   </g>
+   <g id="text_150">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="215.991891" y="152.347048" transform="rotate(-0 215.991891 152.347048)">0</text>
+   </g>
+   <g id="text_151">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="234.178402" y="152.347048" transform="rotate(-0 234.178402 152.347048)">0</text>
+   </g>
+   <g id="text_152">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="252.364913" y="152.347048" transform="rotate(-0 252.364913 152.347048)">0</text>
+   </g>
+   <g id="text_153">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="270.551424" y="152.347048" transform="rotate(-0 270.551424 152.347048)">0</text>
+   </g>
+   <g id="text_154">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="288.737936" y="152.464236" transform="rotate(-0 288.737936 152.464236)">81</text>
+   </g>
+   <g id="text_155">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="306.924447" y="152.347048" transform="rotate(-0 306.924447 152.347048)">0</text>
+   </g>
+   <g id="text_156">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="325.110958" y="152.347048" transform="rotate(-0 325.110958 152.347048)">0</text>
+   </g>
+   <g id="text_157">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="343.297469" y="152.347048" transform="rotate(-0 343.297469 152.347048)">0</text>
+   </g>
+   <g id="text_158">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="361.48398" y="152.347048" transform="rotate(-0 361.48398 152.347048)">0</text>
+   </g>
+   <g id="text_159">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="379.670491" y="152.347048" transform="rotate(-0 379.670491 152.347048)">0</text>
+   </g>
+   <g id="text_160">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="397.857003" y="152.347048" transform="rotate(-0 397.857003 152.347048)">0</text>
+   </g>
+   <g id="text_161">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="416.043514" y="152.347048" transform="rotate(-0 416.043514 152.347048)">0</text>
+   </g>
+   <g id="text_162">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="434.230025" y="152.347048" transform="rotate(-0 434.230025 152.347048)">0</text>
+   </g>
+   <g id="text_163">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="161.432357" y="170.356111" transform="rotate(-0 161.432357 170.356111)">13</text>
+   </g>
+   <g id="text_164">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="179.618868" y="170.406062" transform="rotate(-0 179.618868 170.406062)">1</text>
+   </g>
+   <g id="text_165">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="197.80538" y="170.238923" transform="rotate(-0 197.80538 170.238923)">0</text>
+   </g>
+   <g id="text_166">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="215.991891" y="170.406062" transform="rotate(-0 215.991891 170.406062)">1</text>
+   </g>
+   <g id="text_167">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="234.178402" y="170.238923" transform="rotate(-0 234.178402 170.238923)">0</text>
+   </g>
+   <g id="text_168">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="252.364913" y="170.238923" transform="rotate(-0 252.364913 170.238923)">0</text>
+   </g>
+   <g id="text_169">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="270.551424" y="170.238923" transform="rotate(-0 270.551424 170.238923)">0</text>
+   </g>
+   <g id="text_170">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="288.737936" y="170.238923" transform="rotate(-0 288.737936 170.238923)">0</text>
+   </g>
+   <g id="text_171">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="306.924447" y="170.356111" transform="rotate(-0 306.924447 170.356111)">99</text>
+   </g>
+   <g id="text_172">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="325.110958" y="170.406062" transform="rotate(-0 325.110958 170.406062)">2</text>
+   </g>
+   <g id="text_173">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="343.297469" y="170.406062" transform="rotate(-0 343.297469 170.406062)">4</text>
+   </g>
+   <g id="text_174">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="361.48398" y="170.406062" transform="rotate(-0 361.48398 170.406062)">3</text>
+   </g>
+   <g id="text_175">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="379.670491" y="170.406062" transform="rotate(-0 379.670491 170.406062)">1</text>
+   </g>
+   <g id="text_176">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="397.857003" y="170.238923" transform="rotate(-0 397.857003 170.238923)">0</text>
+   </g>
+   <g id="text_177">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="416.043514" y="170.406062" transform="rotate(-0 416.043514 170.406062)">1</text>
+   </g>
+   <g id="text_178">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="434.230025" y="170.406062" transform="rotate(-0 434.230025 170.406062)">1</text>
+   </g>
+   <g id="text_179">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="161.432357" y="188.297938" transform="rotate(-0 161.432357 188.297938)">2</text>
+   </g>
+   <g id="text_180">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="179.618868" y="188.297938" transform="rotate(-0 179.618868 188.297938)">1</text>
+   </g>
+   <g id="text_181">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="197.80538" y="188.130799" transform="rotate(-0 197.80538 188.130799)">0</text>
+   </g>
+   <g id="text_182">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="215.991891" y="188.130799" transform="rotate(-0 215.991891 188.130799)">0</text>
+   </g>
+   <g id="text_183">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="234.178402" y="188.130799" transform="rotate(-0 234.178402 188.130799)">0</text>
+   </g>
+   <g id="text_184">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="252.364913" y="188.130799" transform="rotate(-0 252.364913 188.130799)">0</text>
+   </g>
+   <g id="text_185">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="270.551424" y="188.130799" transform="rotate(-0 270.551424 188.130799)">0</text>
+   </g>
+   <g id="text_186">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="288.737936" y="188.130799" transform="rotate(-0 288.737936 188.130799)">0</text>
+   </g>
+   <g id="text_187">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="306.924447" y="188.297938" transform="rotate(-0 306.924447 188.297938)">3</text>
+   </g>
+   <g id="text_188">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #ffffff" x="325.110958" y="188.247986" transform="rotate(-0 325.110958 188.247986)">306</text>
+   </g>
+   <g id="text_189">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="343.297469" y="188.130799" transform="rotate(-0 343.297469 188.130799)">0</text>
+   </g>
+   <g id="text_190">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="361.48398" y="188.297938" transform="rotate(-0 361.48398 188.297938)">3</text>
+   </g>
+   <g id="text_191">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="379.670491" y="188.130799" transform="rotate(-0 379.670491 188.130799)">0</text>
+   </g>
+   <g id="text_192">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="397.857003" y="188.130799" transform="rotate(-0 397.857003 188.130799)">0</text>
+   </g>
+   <g id="text_193">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="416.043514" y="188.130799" transform="rotate(-0 416.043514 188.130799)">0</text>
+   </g>
+   <g id="text_194">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="434.230025" y="188.130799" transform="rotate(-0 434.230025 188.130799)">0</text>
+   </g>
+   <g id="text_195">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="161.432357" y="206.189813" transform="rotate(-0 161.432357 206.189813)">1</text>
+   </g>
+   <g id="text_196">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="179.618868" y="206.189813" transform="rotate(-0 179.618868 206.189813)">2</text>
+   </g>
+   <g id="text_197">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="197.80538" y="206.022674" transform="rotate(-0 197.80538 206.022674)">0</text>
+   </g>
+   <g id="text_198">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="215.991891" y="206.022674" transform="rotate(-0 215.991891 206.022674)">0</text>
+   </g>
+   <g id="text_199">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="234.178402" y="206.189813" transform="rotate(-0 234.178402 206.189813)">1</text>
+   </g>
+   <g id="text_200">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="252.364913" y="206.189813" transform="rotate(-0 252.364913 206.189813)">1</text>
+   </g>
+   <g id="text_201">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="270.551424" y="206.189813" transform="rotate(-0 270.551424 206.189813)">1</text>
+   </g>
+   <g id="text_202">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="288.737936" y="206.022674" transform="rotate(-0 288.737936 206.022674)">0</text>
+   </g>
+   <g id="text_203">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="306.924447" y="206.189813" transform="rotate(-0 306.924447 206.189813)">2</text>
+   </g>
+   <g id="text_204">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="325.110958" y="206.022674" transform="rotate(-0 325.110958 206.022674)">0</text>
+   </g>
+   <g id="text_205">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #ffffff" x="343.297469" y="206.139862" transform="rotate(-0 343.297469 206.139862)">436</text>
+   </g>
+   <g id="text_206">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="361.48398" y="206.022674" transform="rotate(-0 361.48398 206.022674)">0</text>
+   </g>
+   <g id="text_207">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="379.670491" y="206.022674" transform="rotate(-0 379.670491 206.022674)">0</text>
+   </g>
+   <g id="text_208">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="397.857003" y="206.022674" transform="rotate(-0 397.857003 206.022674)">0</text>
+   </g>
+   <g id="text_209">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="416.043514" y="206.189813" transform="rotate(-0 416.043514 206.189813)">2</text>
+   </g>
+   <g id="text_210">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="434.230025" y="206.189813" transform="rotate(-0 434.230025 206.189813)">5</text>
+   </g>
+   <g id="text_211">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="161.432357" y="223.91455" transform="rotate(-0 161.432357 223.91455)">0</text>
+   </g>
+   <g id="text_212">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="179.618868" y="224.081688" transform="rotate(-0 179.618868 224.081688)">1</text>
+   </g>
+   <g id="text_213">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="197.80538" y="223.91455" transform="rotate(-0 197.80538 223.91455)">0</text>
+   </g>
+   <g id="text_214">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="215.991891" y="223.91455" transform="rotate(-0 215.991891 223.91455)">0</text>
+   </g>
+   <g id="text_215">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="234.178402" y="223.91455" transform="rotate(-0 234.178402 223.91455)">0</text>
+   </g>
+   <g id="text_216">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="252.364913" y="223.91455" transform="rotate(-0 252.364913 223.91455)">0</text>
+   </g>
+   <g id="text_217">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="270.551424" y="223.91455" transform="rotate(-0 270.551424 223.91455)">0</text>
+   </g>
+   <g id="text_218">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="288.737936" y="223.91455" transform="rotate(-0 288.737936 223.91455)">0</text>
+   </g>
+   <g id="text_219">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="306.924447" y="224.081688" transform="rotate(-0 306.924447 224.081688)">1</text>
+   </g>
+   <g id="text_220">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="325.110958" y="224.081688" transform="rotate(-0 325.110958 224.081688)">5</text>
+   </g>
+   <g id="text_221">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="343.297469" y="223.91455" transform="rotate(-0 343.297469 223.91455)">0</text>
+   </g>
+   <g id="text_222">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #ffffff" x="361.48398" y="224.031737" transform="rotate(-0 361.48398 224.031737)">239</text>
+   </g>
+   <g id="text_223">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="379.670491" y="223.91455" transform="rotate(-0 379.670491 223.91455)">0</text>
+   </g>
+   <g id="text_224">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="397.857003" y="223.91455" transform="rotate(-0 397.857003 223.91455)">0</text>
+   </g>
+   <g id="text_225">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="416.043514" y="223.91455" transform="rotate(-0 416.043514 223.91455)">0</text>
+   </g>
+   <g id="text_226">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="434.230025" y="223.91455" transform="rotate(-0 434.230025 223.91455)">0</text>
+   </g>
+   <g id="text_227">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="161.432357" y="241.806425" transform="rotate(-0 161.432357 241.806425)">0</text>
+   </g>
+   <g id="text_228">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="179.618868" y="241.806425" transform="rotate(-0 179.618868 241.806425)">0</text>
+   </g>
+   <g id="text_229">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="197.80538" y="241.806425" transform="rotate(-0 197.80538 241.806425)">0</text>
+   </g>
+   <g id="text_230">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="215.991891" y="241.806425" transform="rotate(-0 215.991891 241.806425)">0</text>
+   </g>
+   <g id="text_231">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="234.178402" y="241.806425" transform="rotate(-0 234.178402 241.806425)">0</text>
+   </g>
+   <g id="text_232">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="252.364913" y="241.806425" transform="rotate(-0 252.364913 241.806425)">0</text>
+   </g>
+   <g id="text_233">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="270.551424" y="241.806425" transform="rotate(-0 270.551424 241.806425)">0</text>
+   </g>
+   <g id="text_234">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="288.737936" y="241.806425" transform="rotate(-0 288.737936 241.806425)">0</text>
+   </g>
+   <g id="text_235">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="306.924447" y="241.806425" transform="rotate(-0 306.924447 241.806425)">0</text>
+   </g>
+   <g id="text_236">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="325.110958" y="241.806425" transform="rotate(-0 325.110958 241.806425)">0</text>
+   </g>
+   <g id="text_237">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="343.297469" y="241.806425" transform="rotate(-0 343.297469 241.806425)">0</text>
+   </g>
+   <g id="text_238">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="361.48398" y="241.973564" transform="rotate(-0 361.48398 241.973564)">1</text>
+   </g>
+   <g id="text_239">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="379.670491" y="241.923613" transform="rotate(-0 379.670491 241.923613)">101</text>
+   </g>
+   <g id="text_240">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="397.857003" y="241.806425" transform="rotate(-0 397.857003 241.806425)">0</text>
+   </g>
+   <g id="text_241">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="416.043514" y="241.806425" transform="rotate(-0 416.043514 241.806425)">0</text>
+   </g>
+   <g id="text_242">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="434.230025" y="241.806425" transform="rotate(-0 434.230025 241.806425)">0</text>
+   </g>
+   <g id="text_243">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="161.432357" y="259.698301" transform="rotate(-0 161.432357 259.698301)">0</text>
+   </g>
+   <g id="text_244">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="179.618868" y="259.698301" transform="rotate(-0 179.618868 259.698301)">0</text>
+   </g>
+   <g id="text_245">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="197.80538" y="259.698301" transform="rotate(-0 197.80538 259.698301)">0</text>
+   </g>
+   <g id="text_246">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="215.991891" y="259.698301" transform="rotate(-0 215.991891 259.698301)">0</text>
+   </g>
+   <g id="text_247">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="234.178402" y="259.698301" transform="rotate(-0 234.178402 259.698301)">0</text>
+   </g>
+   <g id="text_248">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="252.364913" y="259.698301" transform="rotate(-0 252.364913 259.698301)">0</text>
+   </g>
+   <g id="text_249">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="270.551424" y="259.698301" transform="rotate(-0 270.551424 259.698301)">0</text>
+   </g>
+   <g id="text_250">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="288.737936" y="259.698301" transform="rotate(-0 288.737936 259.698301)">0</text>
+   </g>
+   <g id="text_251">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="306.924447" y="259.698301" transform="rotate(-0 306.924447 259.698301)">0</text>
+   </g>
+   <g id="text_252">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="325.110958" y="259.698301" transform="rotate(-0 325.110958 259.698301)">0</text>
+   </g>
+   <g id="text_253">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="343.297469" y="259.698301" transform="rotate(-0 343.297469 259.698301)">0</text>
+   </g>
+   <g id="text_254">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="361.48398" y="259.698301" transform="rotate(-0 361.48398 259.698301)">0</text>
+   </g>
+   <g id="text_255">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="379.670491" y="259.698301" transform="rotate(-0 379.670491 259.698301)">0</text>
+   </g>
+   <g id="text_256">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="397.857003" y="259.815488" transform="rotate(-0 397.857003 259.815488)">129</text>
+   </g>
+   <g id="text_257">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="416.043514" y="259.698301" transform="rotate(-0 416.043514 259.698301)">0</text>
+   </g>
+   <g id="text_258">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="434.230025" y="259.698301" transform="rotate(-0 434.230025 259.698301)">0</text>
+   </g>
+   <g id="text_259">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="161.432357" y="277.590176" transform="rotate(-0 161.432357 277.590176)">0</text>
+   </g>
+   <g id="text_260">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="179.618868" y="277.590176" transform="rotate(-0 179.618868 277.590176)">0</text>
+   </g>
+   <g id="text_261">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="197.80538" y="277.590176" transform="rotate(-0 197.80538 277.590176)">0</text>
+   </g>
+   <g id="text_262">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="215.991891" y="277.757315" transform="rotate(-0 215.991891 277.757315)">1</text>
+   </g>
+   <g id="text_263">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="234.178402" y="277.757315" transform="rotate(-0 234.178402 277.757315)">2</text>
+   </g>
+   <g id="text_264">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="252.364913" y="277.590176" transform="rotate(-0 252.364913 277.590176)">0</text>
+   </g>
+   <g id="text_265">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="270.551424" y="277.590176" transform="rotate(-0 270.551424 277.590176)">0</text>
+   </g>
+   <g id="text_266">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="288.737936" y="277.757315" transform="rotate(-0 288.737936 277.757315)">3</text>
+   </g>
+   <g id="text_267">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="306.924447" y="277.757315" transform="rotate(-0 306.924447 277.757315)">2</text>
+   </g>
+   <g id="text_268">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="325.110958" y="277.590176" transform="rotate(-0 325.110958 277.590176)">0</text>
+   </g>
+   <g id="text_269">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="343.297469" y="277.590176" transform="rotate(-0 343.297469 277.590176)">0</text>
+   </g>
+   <g id="text_270">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="361.48398" y="277.590176" transform="rotate(-0 361.48398 277.590176)">0</text>
+   </g>
+   <g id="text_271">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="379.670491" y="277.590176" transform="rotate(-0 379.670491 277.590176)">0</text>
+   </g>
+   <g id="text_272">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="397.857003" y="277.590176" transform="rotate(-0 397.857003 277.590176)">0</text>
+   </g>
+   <g id="text_273">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="416.043514" y="277.707363" transform="rotate(-0 416.043514 277.707363)">79</text>
+   </g>
+   <g id="text_274">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="434.230025" y="277.590176" transform="rotate(-0 434.230025 277.590176)">0</text>
+   </g>
+   <g id="text_275">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="161.432357" y="295.64919" transform="rotate(-0 161.432357 295.64919)">1</text>
+   </g>
+   <g id="text_276">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="179.618868" y="295.599239" transform="rotate(-0 179.618868 295.599239)">10</text>
+   </g>
+   <g id="text_277">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="197.80538" y="295.482051" transform="rotate(-0 197.80538 295.482051)">0</text>
+   </g>
+   <g id="text_278">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="215.991891" y="295.482051" transform="rotate(-0 215.991891 295.482051)">0</text>
+   </g>
+   <g id="text_279">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="234.178402" y="295.482051" transform="rotate(-0 234.178402 295.482051)">0</text>
+   </g>
+   <g id="text_280">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="252.364913" y="295.599239" transform="rotate(-0 252.364913 295.599239)">8</text>
+   </g>
+   <g id="text_281">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="270.551424" y="295.482051" transform="rotate(-0 270.551424 295.482051)">0</text>
+   </g>
+   <g id="text_282">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="288.737936" y="295.482051" transform="rotate(-0 288.737936 295.482051)">0</text>
+   </g>
+   <g id="text_283">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="306.924447" y="295.64919" transform="rotate(-0 306.924447 295.64919)">1</text>
+   </g>
+   <g id="text_284">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="325.110958" y="295.482051" transform="rotate(-0 325.110958 295.482051)">0</text>
+   </g>
+   <g id="text_285">
+    <text style="font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="343.297469" y="295.64919" transform="rotate(-0 343.297469 295.64919)">2</text>
+   </g>
+   <g id="text_286">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="361.48398" y="295.482051" transform="rotate(-0 361.48398 295.482051)">0</text>
+   </g>
+   <g id="text_287">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="379.670491" y="295.482051" transform="rotate(-0 379.670491 295.482051)">0</text>
+   </g>
+   <g id="text_288">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="397.857003" y="295.482051" transform="rotate(-0 397.857003 295.482051)">0</text>
+   </g>
+   <g id="text_289">
+    <text style="font-size: 5.5px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #94a3b8" x="416.043514" y="295.482051" transform="rotate(-0 416.043514 295.482051)">0</text>
+   </g>
+   <g id="text_290">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle; fill: #0f172a" x="434.230025" y="295.599239" transform="rotate(-0 434.230025 295.599239)">213</text>
+   </g>
+   <g id="text_291">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle" x="297.831191" y="8.84475" transform="rotate(-0 297.831191 8.84475)">Experiment 1 (EMA) Held-Out Test Confusion Matrix (N = 2,878 | Correct = 2,721 | Acc = 94.54%)</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_7">
+    <path d="M 451.070463 271.539183 
+L 462.226406 271.539183 
+L 462.226406 48.420324 
+L 451.070463 48.420324 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <image xlink:href="data:image/png;base64,
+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" id="image9864b88e5f" transform="scale(1 -1) translate(0 -223.2)" x="450.96" y="-48.24" width="11.28" height="223.2"/>
+   <g id="matplotlib.axis_3"/>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_17">
+     <g id="line2d_33">
+      <defs>
+       <path id="mf1d8f572ba" d="M 0 0 
+L 3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mf1d8f572ba" x="462.226406" y="271.539183" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_292">
+      <text style="font-size: 7px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: start" x="469.226406" y="273.965941" transform="rotate(-0 469.226406 273.965941)">0</text>
+     </g>
+    </g>
+    <g id="ytick_18">
+     <g id="line2d_34">
+      <g>
+       <use xlink:href="#mf1d8f572ba" x="462.226406" y="245.952158" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_293">
+      <text style="font-size: 7px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: start" x="469.226406" y="248.378916" transform="rotate(-0 469.226406 248.378916)">50</text>
+     </g>
+    </g>
+    <g id="ytick_19">
+     <g id="line2d_35">
+      <g>
+       <use xlink:href="#mf1d8f572ba" x="462.226406" y="220.365133" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_294">
+      <text style="font-size: 7px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: start" x="469.226406" y="222.791891" transform="rotate(-0 469.226406 222.791891)">100</text>
+     </g>
+    </g>
+    <g id="ytick_20">
+     <g id="line2d_36">
+      <g>
+       <use xlink:href="#mf1d8f572ba" x="462.226406" y="194.778108" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_295">
+      <text style="font-size: 7px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: start" x="469.226406" y="197.204865" transform="rotate(-0 469.226406 197.204865)">150</text>
+     </g>
+    </g>
+    <g id="ytick_21">
+     <g id="line2d_37">
+      <g>
+       <use xlink:href="#mf1d8f572ba" x="462.226406" y="169.191082" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_296">
+      <text style="font-size: 7px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: start" x="469.226406" y="171.61784" transform="rotate(-0 469.226406 171.61784)">200</text>
+     </g>
+    </g>
+    <g id="ytick_22">
+     <g id="line2d_38">
+      <g>
+       <use xlink:href="#mf1d8f572ba" x="462.226406" y="143.604057" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_297">
+      <text style="font-size: 7px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: start" x="469.226406" y="146.030815" transform="rotate(-0 469.226406 146.030815)">250</text>
+     </g>
+    </g>
+    <g id="ytick_23">
+     <g id="line2d_39">
+      <g>
+       <use xlink:href="#mf1d8f572ba" x="462.226406" y="118.017032" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_298">
+      <text style="font-size: 7px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: start" x="469.226406" y="120.44379" transform="rotate(-0 469.226406 120.44379)">300</text>
+     </g>
+    </g>
+    <g id="ytick_24">
+     <g id="line2d_40">
+      <g>
+       <use xlink:href="#mf1d8f572ba" x="462.226406" y="92.430007" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_299">
+      <text style="font-size: 7px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: start" x="469.226406" y="94.856765" transform="rotate(-0 469.226406 94.856765)">350</text>
+     </g>
+    </g>
+    <g id="ytick_25">
+     <g id="line2d_41">
+      <g>
+       <use xlink:href="#mf1d8f572ba" x="462.226406" y="66.842982" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_300">
+      <text style="font-size: 7px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: start" x="469.226406" y="69.26974" transform="rotate(-0 469.226406 69.26974)">400</text>
+     </g>
+    </g>
+    <g id="text_301">
+     <text style="font-size: 8px; font-family: 'Times New Roman', 'DejaVu Serif', 'Liberation Serif', serif; text-anchor: middle" x="489.281406" y="159.979753" transform="rotate(-90 489.281406 159.979753)">Prediction Count</text>
+    </g>
+   </g>
+   <g id="LineCollection_1"/>
+   <g id="patch_8">
+    <path d="M 451.070463 271.539183 
+L 456.648435 271.539183 
+L 462.226406 271.539183 
+L 462.226406 48.420324 
+L 456.648435 48.420324 
+L 451.070463 48.420324 
+L 451.070463 271.539183 
+z
+" style="fill: none; stroke: #334155; stroke-width: 0.75; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pd7e4d0c589">
+   <rect x="152.339102" y="16.84475" width="290.984179" height="286.270007"/>
+  </clipPath>
+ </defs>
+</svg>

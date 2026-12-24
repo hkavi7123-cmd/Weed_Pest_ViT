@@ -1,0 +1,17 @@
+Class Index,Raw Class Code,Common Name,Scientific Name,Precision (%),Recall (%),F1-Score (%),Test Support (Images)
+0,0.Kena_(Commplina_benghalensio),Benghal Dayflower (Kena),Commelina benghalensis,56.76,65.62,60.87,256
+1,1..Lavhala_(Cyperus_Rotundus),Nut Grass / Purple Nutsedge (Lavhala),Cyperus rotundus,71.5,80.79,75.86,177
+2,10.Gajar_gavat_(Parthenium hysterophorus),Parthenium / Congress Grass (Gajar Gavat),Parthenium hysterophorus,83.4,88.79,86.01,232
+3,11.Graceful_Sandmart_(Euphorbia hypericifolia),Graceful Sandmat,Euphorbia hypericifolia,54.55,60.0,57.14,40
+4,12.Sicklepod_(Senna obtusifolia),Sicklepod / Takla (Senna obtusifolia),Senna obtusifolia (Cassia tora),60.76,49.48,54.55,97
+5,13.Harali_(Cynodon_dactylon),Bermuda Grass / Doob Grass (Harali),Cynodon dactylon,63.43,79.44,70.54,107
+6,14.Dwarf_cassia_(Chamaecrista pumila),Dwarf Cassia / Sensitive Partridge Pea,Chamaecrista pumila,90.27,85.2,87.66,196
+7,15.Punarnava _(Boerhaavia diffusa),Spreading Hogweed / Tarvine (Punarnava),Boerhaavia diffusa,68.12,57.32,62.25,82
+8,2.Lamber_Quarter_plant(Chenopodium ),Lamb's Quarters (Bathua / Chandan Batwa),Chenopodium album,51.35,30.16,38.0,126
+9,3.Little_Mallow(Malva parviflora),Cheeseweed / Little Mallow,Malva parviflora,83.16,75.24,79.0,315
+10,4.Moti_dudhi(Euphorbia_geneculata_L),Wild Poinsettia (Moti Dudhi),Euphorbia geniculata (heterophylla),86.32,81.15,83.66,451
+11,5.Obscure_morning _glory(Ipomoea obscura),Obscure Morning Glory,Ipomoea obscura,64.98,73.17,68.83,246
+12,6.Asian_Pigeonwings_(Clitoria Ternatea),Asian Pigeonwings / Butterfly Pea (Aparajita),Clitoria ternatea,59.73,87.25,70.92,102
+13,7.Bilayat_(Mexicana_Argemone),Mexican Prickly Poppy (Bilayat / Satyanashi),Argemone mexicana,90.65,97.67,94.03,129
+14,8.Choti_dudhi_(Euphorbia_hirta),Asthma Plant / Garden Spurge (Choti Dudhi),Euphorbia hirta,92.73,58.62,71.83,87
+15,9.Digitaria_SP_(Digitaria Sanguinalis ),Crabgrass / Large Crabgrass,Digitaria sanguinalis,72.4,68.09,70.18,235

@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.log
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Dataset
+data/
+*Weed*Datas*
+*Pest*Datas*
+
+# Model Checkpoints
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.safetensors
+
+# Cache
+scratch/
+.pytest_cache/
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*.pre_vit_bak

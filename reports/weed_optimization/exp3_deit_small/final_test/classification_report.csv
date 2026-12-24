@@ -1,0 +1,17 @@
+class_idx,class_name,support,tp,fp,fn,precision,recall,f1_score
+0,0.Kena_(Commplina_benghalensio),256,224,20,32,0.918,0.875,0.896
+1,1..Lavhala_(Cyperus_Rotundus),177,166,26,11,0.8646,0.9379,0.8997
+2,10.Gajar_gavat_(Parthenium hysterophorus),232,225,2,7,0.9912,0.9698,0.9804
+3,11.Graceful_Sandmart_(Euphorbia hypericifolia),40,37,10,3,0.7872,0.925,0.8506
+4,12.Sicklepod_(Senna obtusifolia),97,89,3,8,0.9674,0.9175,0.9418
+5,13.Harali_(Cynodon_dactylon),107,94,10,13,0.9038,0.8785,0.891
+6,14.Dwarf_cassia_(Chamaecrista pumila),196,192,5,4,0.9746,0.9796,0.9771
+7,15.Punarnava _(Boerhaavia diffusa),82,79,2,3,0.9753,0.9634,0.9693
+8,2.Lamber_Quarter_plant(Chenopodium ),126,96,25,30,0.7934,0.7619,0.7773
+9,3.Little_Mallow(Malva parviflora),315,307,17,8,0.9475,0.9746,0.9609
+10,4.Moti_dudhi(Euphorbia_geneculata_L),451,436,16,15,0.9646,0.9667,0.9657
+11,5.Obscure_morning _glory(Ipomoea obscura),246,232,7,14,0.9707,0.9431,0.9567
+12,6.Asian_Pigeonwings_(Clitoria Ternatea),102,99,4,3,0.9612,0.9706,0.9659
+13,7.Bilayat_(Mexicana_Argemone),129,129,2,0,0.9847,1.0,0.9923
+14,8.Choti_dudhi_(Euphorbia_hirta),87,84,5,3,0.9438,0.9655,0.9545
+15,9.Digitaria_SP_(Digitaria Sanguinalis ),235,212,23,23,0.9021,0.9021,0.9021

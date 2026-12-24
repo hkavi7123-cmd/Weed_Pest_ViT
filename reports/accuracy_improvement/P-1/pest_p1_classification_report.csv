@@ -1,0 +1,84 @@
+Class Index,Raw Class Code,Common Name,Benchmark ID,Precision (%),Recall (%),F1-Score (%),Test Support (Images)
+0,class_0,Rice Leaf Roller,IP102 #0,81.4,89.74,85.37,39
+1,class_1,Rice Leaf Caterpillar,IP102 #1,50.0,30.77,38.1,26
+2,class_10,Rice Water Weevil,IP102 #10,62.86,73.33,67.69,30
+3,class_100,Sternochetus Frigidus (Mango Fruit Weevil),IP102 #100,75.0,50.0,60.0,12
+4,class_101,Cicadellidae (Leafhopper Specie),IP102 #101,91.54,94.94,93.21,593
+5,class_11,Rice Leafhopper,IP102 #11,55.0,47.83,51.16,23
+6,class_13,Rice Shell Pest,IP102 #13,60.0,42.86,50.0,7
+7,class_14,Grub (White Grub),IP102 #14,90.48,96.61,93.44,118
+8,class_15,Mole Cricket,IP102 #15,96.65,98.3,97.46,176
+9,class_16,Wireworm,IP102 #16,94.29,90.83,92.52,109
+10,class_17,White Margined Moth,IP102 #17,14.29,15.38,14.81,13
+11,class_18,Black Cutworm,IP102 #18,52.94,40.3,45.76,67
+12,class_19,Large Cutworm,IP102 #19,23.26,25.0,24.1,40
+13,class_20,Yellow Cutworm,IP102 #20,32.69,39.53,35.79,43
+14,class_21,Red Spider Mite,IP102 #21,67.74,56.76,61.76,37
+15,class_22,Corn Borer,IP102 #22,70.41,76.67,73.4,90
+16,class_23,Army Worm,IP102 #23,42.22,46.34,44.19,41
+17,class_24,Aphids,IP102 #24,80.61,84.04,82.29,282
+18,class_25,Potosia Brevitarsis,IP102 #25,91.11,87.23,89.13,47
+19,class_26,Peach Borer,IP102 #26,78.43,80.0,79.21,50
+20,class_27,English Grain Aphid,IP102 #27,44.93,51.67,48.06,60
+21,class_28,Greenbug Aphid,IP102 #28,17.65,25.0,20.69,12
+22,class_29,Bird Cherry-Oat Aphid,IP102 #29,18.18,7.14,10.26,28
+23,class_3,Asiatic Rice Borer,IP102 #3,55.0,64.71,59.46,34
+24,class_31,Penthaleus Major (Blue Oat Mite),IP102 #31,85.71,85.71,85.71,14
+25,class_32,Longlegged Spider Mite,IP102 #32,56.25,60.0,58.06,15
+26,class_33,Wheat Phloeothrips,IP102 #33,59.09,59.09,59.09,22
+27,class_34,Wheat Sawfly,IP102 #34,80.0,82.76,81.36,29
+28,class_36,Beet Fly (Mangold Fly),IP102 #36,40.0,28.57,33.33,7
+29,class_37,Flea Beetle,IP102 #37,88.16,90.54,89.33,74
+30,class_38,Cabbage Army Worm,IP102 #38,33.85,39.29,36.36,56
+31,class_39,Beet Army Worm,IP102 #39,50.0,51.81,50.89,83
+32,class_4,Yellow Rice Borer,IP102 #4,71.43,62.5,66.67,16
+33,class_40,Beet Spot Fly,IP102 #40,61.9,92.86,74.29,14
+34,class_41,Meadow Moth,IP102 #41,75.0,60.0,66.67,20
+35,class_42,Beet Weevil,IP102 #42,62.16,74.19,67.65,31
+36,class_43,Serica Orientalis Motschulsky,IP102 #43,72.22,72.22,72.22,18
+37,class_44,Alfalfa Weevil,IP102 #44,56.25,47.37,51.43,19
+38,class_45,Flax Budworm,IP102 #45,43.21,41.18,42.17,85
+39,class_46,Alfalfa Plant Bug,IP102 #46,42.86,52.17,47.06,46
+40,class_47,Tarnished Plant Bug,IP102 #47,61.43,60.56,60.99,71
+41,class_48,Locustoidea (Locust / Grasshopper),IP102 #48,65.18,66.97,66.06,109
+42,class_49,Lytta Polita,IP102 #49,43.64,47.06,45.28,51
+43,class_5,Rice Gall Midge,IP102 #5,100.0,94.74,97.3,19
+44,class_50,Legume Blister Beetle,IP102 #50,63.04,60.42,61.7,96
+45,class_51,Blister Beetle,IP102 #51,77.78,81.31,79.51,198
+46,class_53,Odontothrips Loti,IP102 #53,90.91,76.92,83.33,13
+47,class_54,Thrips,IP102 #54,40.0,44.44,42.11,9
+48,class_56,Pieris Canidia (Indian Cabbage White),IP102 #56,33.33,27.27,30.0,11
+49,class_57,Apolygus Lucorum (Green Plant Bug),IP102 #57,100.0,28.57,44.44,7
+50,class_58,Limacodidae (Slug Moth),IP102 #58,26.47,19.15,22.22,47
+51,class_6,Rice Stemfly,IP102 #6,71.43,83.33,76.92,6
+52,class_62,Oides Decempunctata (Leaf Beetle),IP102 #62,100.0,97.14,98.55,35
+53,class_64,Pseudococcus Comstocki (Mealybug),IP102 #64,100.0,84.62,91.67,13
+54,class_65,Parathrene Regalis (Clearwing Moth),IP102 #65,83.33,83.33,83.33,6
+55,class_66,Ampelophaga (Grape Sphinx Moth),IP102 #66,86.67,92.86,89.66,56
+56,class_67,Lycorma Delicatula (Spotted Lanternfly),IP102 #67,100.0,98.53,99.26,68
+57,class_68,Xylotrechus (Longhorn Beetle),IP102 #68,90.32,90.32,90.32,31
+58,class_69,Cicadella Viridis (Green Leafhopper),IP102 #69,78.79,63.41,70.27,41
+59,class_7,Brown Plant Hopper,IP102 #7,64.29,40.91,50.0,22
+60,class_70,Miridae (Plant Bug),IP102 #70,85.47,78.74,81.97,254
+61,class_71,Trialeurodes Vaporariorum (Whitefly),IP102 #71,68.42,56.52,61.9,23
+62,class_73,Papilio Xuthus (Citrus Swallowtail),IP102 #73,60.0,68.18,63.83,22
+63,class_74,Panonychus Citri (Citrus Red Mite),IP102 #74,37.5,42.86,40.0,14
+64,class_76,Icerya Purchasi (Cottony Cushion Scale),IP102 #76,83.58,94.92,88.89,59
+65,class_77,Unaspis Yanonensis (Arrowhead Scale),IP102 #77,93.33,68.63,79.1,102
+66,class_78,Ceroplastes Rubens (Red Wax Scale),IP102 #78,86.81,92.94,89.77,85
+67,class_79,Chrysomphalus Aonidum (Florida Red Scale),IP102 #79,73.68,71.79,72.73,39
+68,class_8,White Backed Plant Hopper,IP102 #8,35.29,37.5,36.36,16
+69,class_81,Nipaecoccus Vastator (Spherical Mealybug),IP102 #81,70.59,100.0,82.76,12
+70,class_82,Aleurocanthus Spiniferus (Spiny Blackfly),IP102 #82,83.87,96.3,89.66,27
+71,class_83,Tetradacus Cirotvor (Chinese Citrus Fly),IP102 #83,44.44,30.77,36.36,13
+72,class_84,Dacus Dorsalis (Oriental Fruit Fly),IP102 #84,80.77,80.77,80.77,26
+73,class_85,Bactrocera Tsuneonis (Japanese Fruit Fly),IP102 #85,25.0,16.67,20.0,6
+74,class_86,Prodenia Litura (Tobacco Cutworm),IP102 #86,59.21,52.94,55.9,85
+75,class_87,Adristyrannus,IP102 #87,75.0,77.78,76.36,27
+76,class_9,Small Brown Plant Hopper,IP102 #9,14.29,16.67,15.38,12
+77,class_92,Scirtothrips Dorsalis (Chilli Thrips),IP102 #92,35.29,40.0,37.5,15
+78,class_94,Lawana Imitata (Flatid Planthopper),IP102 #94,88.0,75.86,81.48,29
+79,class_95,Salurnis Marginella,IP102 #95,82.5,89.19,85.71,37
+80,class_96,Deporaus Marginatus (Mango Leaf-Cutting Weevil),IP102 #96,66.67,76.92,71.43,13
+81,class_97,Chlumetia Transversa (Mango Shoot Borer),IP102 #97,50.0,41.67,45.45,12
+82,class_99,Rhytidodera Bowrinii (Mango Stem Borer),IP102 #99,72.41,72.41,72.41,29
