@@ -751,32 +751,74 @@ def generate_gradcam(
 # SAMPLE IMAGES HELPER
 # ==============================================================================
 def get_sample_images(task: str) -> Dict[str, Path]:
-    """Find sample held-out images for instant demonstration."""
+    """
+    Find sample images from the deployment-friendly sample_images folder.
+    Falls back to the original processed dataset folders for local execution.
+    """
+
     samples = {}
-    if task == "weed":
-        val_dir = PROJECT_ROOT / "data" / "processed" / "weed" / "test"
-        if not val_dir.exists():
-            val_dir = PROJECT_ROOT / "data" / "processed" / "weed" / "val"
-        if val_dir.exists():
-            for folder in sorted(val_dir.iterdir()):
-                if folder.is_dir():
-                    imgs = list(folder.glob("*.png")) + list(folder.glob("*.jpg"))
-                    if imgs:
-                        clean_label = folder.name.split("_")[0]
-                        samples[f"Weed: {clean_label} ({folder.name[:25]}...)"] = imgs[0]
-                if len(samples) >= 6:
-                    break
-    else:
-        test_dir = PROJECT_ROOT / "data" / "processed" / "pest" / "test"
-        if test_dir.exists():
-            for folder in sorted(test_dir.iterdir()):
-                if folder.is_dir():
-                    imgs = list(folder.glob("*.jpg")) + list(folder.glob("*.png"))
-                    if imgs:
-                        info = format_pest_name(folder.name)
-                        samples[f"Pest: {folder.name} ({info['common_name']})"] = imgs[0]
-                if len(samples) >= 6:
-                    break
+
+    # Normalize task name
+    task = str(task).lower().strip()
+
+    # New deployment-friendly sample directory
+    sample_dir = PROJECT_ROOT / "sample_images" / task
+
+    # Supported image formats
+    extensions = {".jpg", ".jpeg", ".png"}
+
+    sample_files = []
+
+    # First priority: sample_images folder
+    if sample_dir.exists() and sample_dir.is_dir():
+
+        sample_files = sorted(
+            [
+                p for p in sample_dir.rglob("*")
+                if p.is_file() and p.suffix.lower() in extensions
+            ]
+        )
+
+    # Fallback: original processed dataset
+    if not sample_files:
+
+        if task == "weed":
+            dataset_dir = PROJECT_ROOT / "data" / "processed" / "weed" / "test"
+
+            if not dataset_dir.exists():
+                dataset_dir = PROJECT_ROOT / "data" / "processed" / "weed" / "val"
+
+        elif task == "pest":
+            dataset_dir = PROJECT_ROOT / "data" / "processed" / "pest" / "test"
+
+        else:
+            return samples
+
+        if dataset_dir.exists():
+            sample_files = sorted(
+                [
+                    p for p in dataset_dir.rglob("*")
+                    if p.is_file() and p.suffix.lower() in extensions
+                ]
+            )
+
+    # Create dropdown options
+    for image_path in sample_files[:10]:
+
+        if task == "weed":
+            label = format_weed_name(image_path.stem)
+            common_name = label.get("common_name", image_path.stem)
+
+            display_name = f"Weed: {common_name} ({image_path.name})"
+
+        else:
+            label = format_pest_name(image_path.stem)
+            common_name = label.get("common_name", image_path.stem)
+
+            display_name = f"Pest: {common_name} ({image_path.name})"
+
+        samples[display_name] = image_path
+
     return samples
 
 
